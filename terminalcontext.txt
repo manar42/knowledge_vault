@@ -1,0 +1,2545 @@
+📁 .agent
+  📁 workflows
+    📄 backup_restore_guide.md
+📁 .dart_tool
+  📁 build_resolvers
+    📄 sdk.sum
+    📄 sdk.sum.deps
+  📁 chrome-device
+    📁 Default
+      📄 Account Web Data
+      📄 Account Web Data-journal
+      📄 Affiliation Database
+      📄 Affiliation Database-journal
+      📁 AutofillStrikeDatabase
+        📄 LOCK
+        📄 LOG
+        📄 LOG.old
+      📁 blob_storage
+        📁 1aa543c1-cd9c-4bed-839f-01bb7f3c1d74
+        📁 76b16c49-82d3-4b6a-b24b-a4c270288dc2
+        📁 f8f9e4a8-e7d1-44b9-baf6-2d29735e85ba
+      📄 BookmarkMergedSurfaceOrdering
+      📄 BrowsingTopicsSiteData
+      📄 BrowsingTopicsSiteData-journal
+      📄 BrowsingTopicsState
+      📁 BudgetDatabase
+        📄 LOCK
+        📄 LOG
+        📄 LOG.old
+      📁 chrome_cart_db
+        📄 LOCK
+        📄 LOG
+        📄 LOG.old
+      📁 ClientCertificates
+        📄 LOCK
+        📄 LOG
+        📄 LOG.old
+      📁 commerce_subscription_db
+        📄 LOCK
+        📄 LOG
+        📄 LOG.old
+      📄 DIPS
+      📁 discounts_db
+        📄 LOCK
+        📄 LOG
+        📄 LOG.old
+      📁 discount_infos_db
+        📄 LOCK
+        📄 LOG
+        📄 LOG.old
+      📁 Download Service
+        📁 EntryDB
+          📄 LOCK
+          📄 LOG
+          📄 LOG.old
+        📁 Files
+          📄 c5b4695d-90a7-4cd8-bd8a-bf42b38110ba
+      📁 Extension Rules
+        📄 CURRENT
+        📄 LOCK
+        📄 LOG
+        📄 MANIFEST-000001
+      📁 Extension Scripts
+        📄 CURRENT
+        📄 LOCK
+        📄 LOG
+        📄 MANIFEST-000001
+      📁 Extension State
+        📄 CURRENT
+        📄 LOCK
+        📄 LOG
+        📄 LOG.old
+        📄 MANIFEST-000001
+      📄 Favicons
+      📄 Favicons-journal
+      📁 Feature Engagement Tracker
+        📁 AvailabilityDB
+          📄 LOCK
+          📄 LOG
+          📄 LOG.old
+        📁 EventDB
+          📄 LOCK
+          📄 LOG
+          📄 LOG.old
+      📁 GCM Store
+        📄 CURRENT
+        📁 Encryption
+          📄 CURRENT
+          📄 LOCK
+          📄 LOG
+          📄 LOG.old
+          📄 MANIFEST-000001
+        📄 LOCK
+        📄 LOG
+        📄 MANIFEST-000001
+      📄 heavy_ad_intervention_opt_out.db
+      📄 heavy_ad_intervention_opt_out.db-journal
+      📄 History
+      📄 History-journal
+      📁 IndexedDB
+        📁 http_localhost_49634.indexeddb.leveldb
+          📄 CURRENT
+          📄 LOCK
+          📄 LOG
+          📄 MANIFEST-000001
+        📁 http_localhost_62511.indexeddb.leveldb
+          📄 CURRENT
+          📄 LOCK
+          📄 LOG
+          📄 MANIFEST-000001
+        📁 http_localhost_65243.indexeddb.leveldb
+          📄 CURRENT
+          📄 LOCK
+          📄 LOG
+          📄 MANIFEST-000001
+      📁 Local Storage
+        📁 leveldb
+          📄 CURRENT
+          📄 LOCK
+          📄 LOG
+          📄 LOG.old
+          📄 MANIFEST-000001
+      📄 LOCK
+      📄 LOG
+      📄 LOG.old
+      📄 Login Data
+      📄 Login Data For Account
+      📄 Login Data For Account-journal
+      📄 Login Data-journal
+      📁 Network
+        📄 Cookies
+        📄 Cookies-journal
+        📄 Network Persistent State
+        📄 NetworkDataMigrated
+        📄 Reporting and NEL
+        📄 Reporting and NEL-journal
+        📄 TransportSecurity
+        📄 Trust Tokens
+        📄 Trust Tokens-journal
+      📄 Network Action Predictor
+      📄 Network Action Predictor-journal
+      📁 optimization_guide_hint_cache_store
+        📄 LOCK
+        📄 LOG
+        📄 LOG.old
+      📁 parcel_tracking_db
+        📄 LOCK
+        📄 LOG
+        📄 LOG.old
+      📄 passkey_enclave_state
+      📁 PersistentOriginTrials
+        📄 LOCK
+        📄 LOG
+        📄 LOG.old
+      📄 Preferences
+      📄 PreferredApps
+      📄 README
+      📁 Safe Browsing Network
+        📄 NetworkDataMigrated
+        📄 Safe Browsing Cookies
+        📄 Safe Browsing Cookies-journal
+      📄 Secure Preferences
+      📁 Segmentation Platform
+        📁 SegmentInfoDB
+          📄 LOCK
+          📄 LOG
+          📄 LOG.old
+        📁 SignalDB
+          📄 LOCK
+          📄 LOG
+          📄 LOG.old
+        📁 SignalStorageConfigDB
+          📄 LOCK
+          📄 LOG
+          📄 LOG.old
+      📄 ServerCertificate
+      📄 ServerCertificate-journal
+      📁 Service Worker
+        📁 Database
+          📄 CURRENT
+          📄 LOCK
+          📄 LOG
+          📄 LOG.old
+          📄 MANIFEST-000001
+        📁 ScriptCache
+          📄 2cc80dabc69f58b6_0
+          📄 4cb013792b196a35_0
+          📄 4cb013792b196a35_1
+          📄 index
+          📁 index-dir
+            📄 the-real-index
+      📁 Session Storage
+        📄 CURRENT
+        📄 LOCK
+        📄 LOG
+        📄 LOG.old
+        📄 MANIFEST-000001
+      📁 Sessions
+        📄 Session_13411176557035151
+        📄 Session_13411177589015770
+        📄 Session_13411177824436457
+        📄 Tabs_13411177648858720
+        📄 Tabs_13411177650788685
+        📄 Tabs_13411177824717465
+      📁 Shared Dictionary
+        📁 cache
+          📄 index
+          📁 index-dir
+            📄 the-real-index
+        📄 db
+        📄 db-journal
+      📄 SharedStorage
+      📁 shared_proto_db
+        📄 CURRENT
+        📄 LOCK
+        📄 LOG
+        📄 LOG.old
+        📄 MANIFEST-000001
+        📁 metadata
+          📄 CURRENT
+          📄 LOCK
+          📄 LOG
+          📄 LOG.old
+          📄 MANIFEST-000001
+      📄 Shortcuts
+      📄 Shortcuts-journal
+      📁 Site Characteristics Database
+        📄 CURRENT
+        📄 LOCK
+        📄 LOG
+        📄 LOG.old
+        📄 MANIFEST-000001
+      📁 Sync Data
+        📁 LevelDB
+          📄 CURRENT
+          📄 LOCK
+          📄 LOG
+          📄 LOG.old
+          📄 MANIFEST-000001
+      📄 Top Sites
+      📄 Top Sites-journal
+      📄 trusted_vault.pb
+      📄 Web Data
+      📄 Web Data-journal
+      📁 WebStorage
+        📄 QuotaManager
+        📄 QuotaManager-journal
+  📁 dartpad
+    📄 web_plugin_registrant.dart
+  📁 extension_discovery
+    📄 vs_code.json
+  📁 flutter_build
+    📁 7b89ebdc8aee6f2c78c747d635cab745
+      📄 .filecache
+      📄 app.dill
+      📄 dart_build.d
+      📄 dart_build.stamp
+      📄 dart_build_result.json
+      📄 debug_android_application.stamp
+      📄 flutter_assets.d
+      📄 gen_dart_plugin_registrant.stamp
+      📄 gen_localizations.stamp
+      📄 install_code_assets.d
+      📄 install_code_assets.stamp
+      📄 kernel_snapshot_program.d
+      📄 kernel_snapshot_program.stamp
+      📄 native_assets.json
+      📄 outputs.json
+    📄 dart_plugin_registrant.dart
+  📄 package_config.json
+  📄 package_graph.json
+  📁 pub
+    📁 bin
+      📁 build_runner
+        📄 build_runner.dart-3.11.0-200.1.beta.snapshot
+      📁 flutter_launcher_icons
+        📄 flutter_launcher_icons.dart-3.11.0-200.1.beta.snapshot
+  📄 version
+📄 .flutter-plugins-dependencies
+📄 .metadata
+📄 analysis_options.yaml
+📁 android
+  📁 .gradle
+    📁 8.14
+      📁 checksums
+        📄 checksums.lock
+      📁 executionHistory
+        📄 executionHistory.lock
+      📁 expanded
+      📁 fileChanges
+      📁 fileHashes
+        📄 fileHashes.lock
+      📄 gc.properties
+      📁 vcsMetadata
+    📁 buildOutputCleanup
+      📄 buildOutputCleanup.lock
+      📄 cache.properties
+    📄 file-system.probe
+    📁 kotlin
+      📁 errors
+    📁 noVersion
+      📄 buildLogic.lock
+    📁 vcs-1
+      📄 gc.properties
+  📁 .kotlin
+    📁 errors
+    📁 sessions
+  📁 app
+    📄 build.gradle.kts
+    📁 src
+      📁 debug
+        📄 AndroidManifest.xml
+      📁 main
+        📄 AndroidManifest.xml
+        📁 java
+          📁 io
+            📁 flutter
+              📁 plugins
+                📄 GeneratedPluginRegistrant.java
+        📁 kotlin
+          📁 com
+            📁 example
+              📁 knowledge_vault
+                📄 MainActivity.kt
+        📁 res
+          📁 drawable
+            📄 launch_background.xml
+          📁 drawable-hdpi
+          📁 drawable-mdpi
+          📁 drawable-v21
+            📄 launch_background.xml
+          📁 drawable-xhdpi
+          📁 drawable-xxhdpi
+          📁 drawable-xxxhdpi
+          📁 mipmap-anydpi-v26
+            📄 ic_launcher.xml
+          📁 mipmap-hdpi
+          📁 mipmap-mdpi
+          📁 mipmap-xhdpi
+          📁 mipmap-xxhdpi
+          📁 mipmap-xxxhdpi
+          📁 values
+            📄 colors.xml
+            📄 styles.xml
+          📁 values-night
+            📄 styles.xml
+      📁 profile
+        📄 AndroidManifest.xml
+  📄 build.gradle.kts
+  📁 gradle
+    📁 wrapper
+      📄 gradle-wrapper.jar
+      📄 gradle-wrapper.properties
+  📄 gradle.properties
+  📄 gradlew
+  📄 gradlew.bat
+  📄 knowledge_vault_android.iml
+  📄 local.properties
+  📄 settings.gradle.kts
+📁 assets
+  📁 icon
+    📁 images
+📄 flutter_launcher_icons.yaml
+📄 generate_icon.dart
+📁 ios
+  📁 Flutter
+    📄 AppFrameworkInfo.plist
+    📄 Debug.xcconfig
+    📁 ephemeral
+      📄 flutter_lldbinit
+      📄 flutter_lldb_helper.py
+    📄 flutter_export_environment.sh
+    📄 Generated.xcconfig
+    📄 Release.xcconfig
+  📁 Runner
+    📄 AppDelegate.swift
+    📁 Assets.xcassets
+      📁 AppIcon.appiconset
+        📄 Contents.json
+      📁 LaunchImage.imageset
+        📄 Contents.json
+        📄 README.md
+    📁 Base.lproj
+      📄 LaunchScreen.storyboard
+      📄 Main.storyboard
+    📄 GeneratedPluginRegistrant.h
+    📄 GeneratedPluginRegistrant.m
+    📄 Info.plist
+    📄 Runner-Bridging-Header.h
+    📄 SceneDelegate.swift
+  📁 Runner.xcodeproj
+    📄 project.pbxproj
+    📁 project.xcworkspace
+      📄 contents.xcworkspacedata
+      📁 xcshareddata
+        📄 IDEWorkspaceChecks.plist
+        📄 WorkspaceSettings.xcsettings
+    📁 xcshareddata
+      📁 xcschemes
+        📄 Runner.xcscheme
+  📁 Runner.xcworkspace
+    📄 contents.xcworkspacedata
+    📁 xcshareddata
+      📄 IDEWorkspaceChecks.plist
+      📄 WorkspaceSettings.xcsettings
+  📁 RunnerTests
+    📄 RunnerTests.swift
+📄 knowledge_vault.iml
+📁 lib
+  📄 main.dart
+  📁 models
+    📄 category.dart
+    📄 knowledge.dart
+    📄 knowledge.g.dart
+  📁 services
+    📄 database_service.dart
+    📄 settings_service.dart
+  📁 utils
+    📄 app_colors.dart
+    📄 app_localizations.dart
+    📄 app_themes.dart
+    📄 helpers.dart
+  📁 viewmodels
+    📄 home_viewmodel.dart
+    📄 knowledge_details_viewmodel.dart
+    📄 knowledge_form_viewmodel.dart
+    📄 settings_viewmodel.dart
+  📁 views
+    📁 screens
+      📄 home_screen.dart
+      📄 knowledge_details_screen.dart
+      📄 knowledge_form_screen.dart
+      📄 settings_screen.dart
+      📄 splash_screen.dart
+    📁 widgets
+      📄 app_drawer.dart
+      📄 knowledge_card.dart
+      📄 knowledge_type_card.dart
+📁 linux
+  📄 CMakeLists.txt
+  📁 flutter
+    📄 CMakeLists.txt
+    📁 ephemeral
+      📁 .plugin_symlinks
+        📁 file_picker
+          📄 analysis_options.yaml
+          📁 android
+            📄 build.gradle
+            📁 gradle
+              📁 wrapper
+                📄 gradle-wrapper.properties
+            📄 proguard-rules.pro
+            📄 settings.gradle
+            📁 src
+              📁 main
+                📄 AndroidManifest.xml
+                📁 kotlin
+                  📁 com
+                    📁 mr
+                      📁 flutter
+                        📁 plugin
+                          📁 filepicker
+                            📄 FileInfo.kt
+                            📄 FilePickerDelegate.kt
+                            📄 FilePickerPlugin.kt
+                            📄 FileUtils.kt
+                            📄 MethodResultWrapper.kt
+          📄 CHANGELOG.md
+          📄 CONTRIBUTING.md
+          📁 example
+            📄 analysis_options.yaml
+            📁 android
+              📁 app
+                📄 build.gradle.kts
+                📁 src
+                  📁 debug
+                    📄 AndroidManifest.xml
+                  📁 main
+                    📄 AndroidManifest.xml
+                    📁 kotlin
+                      📁 com
+                        📁 mr
+                          📁 flutter
+                            📁 plugin
+                              📁 filepicker
+                                📁 file_picker_example
+                                  📄 MainActivity.kt
+                    📁 res
+                      📁 drawable
+                        📄 launch_background.xml
+                      📁 drawable-v21
+                        📄 launch_background.xml
+                      📁 mipmap-hdpi
+                      📁 mipmap-mdpi
+                      📁 mipmap-xhdpi
+                      📁 mipmap-xxhdpi
+                      📁 mipmap-xxxhdpi
+                      📁 values
+                        📄 styles.xml
+                      📁 values-night
+                        📄 styles.xml
+                  📁 profile
+                    📄 AndroidManifest.xml
+              📄 build.gradle.kts
+              📁 gradle
+                📁 wrapper
+                  📄 gradle-wrapper.properties
+              📄 gradle.properties
+              📄 settings.gradle.kts
+            📁 ios
+              📁 Flutter
+                📄 AppFrameworkInfo.plist
+                📄 Debug.xcconfig
+                📄 Release.xcconfig
+              📄 gpxgenerator_path.gpx
+              📁 Runner
+                📄 AppDelegate.h
+                📄 AppDelegate.m
+                📄 AppDelegate.swift
+                📁 Assets.xcassets
+                  📁 AppIcon.appiconset
+                    📄 Contents.json
+                  📁 LaunchImage.imageset
+                    📄 Contents.json
+                    📄 README.md
+                📁 Base.lproj
+                  📄 LaunchScreen.storyboard
+                  📄 Main.storyboard
+                📄 File.swift
+                📄 Info.plist
+                📄 main.m
+                📄 Runner-Bridging-Header.h
+              📁 Runner.xcodeproj
+                📄 project.pbxproj
+                📁 project.xcworkspace
+                  📄 contents.xcworkspacedata
+                  📁 xcshareddata
+                    📄 IDEWorkspaceChecks.plist
+                    📁 swiftpm
+                      📄 Package.resolved
+                    📄 WorkspaceSettings.xcsettings
+                📁 xcshareddata
+                  📁 xcschemes
+                    📄 Runner.xcscheme
+              📁 Runner.xcworkspace
+                📄 contents.xcworkspacedata
+                📁 xcshareddata
+                  📄 IDEWorkspaceChecks.plist
+                  📁 swiftpm
+                    📄 Package.resolved
+                  📄 WorkspaceSettings.xcsettings
+            📁 lib
+              📄 main.dart
+              📁 src
+                📄 file_picker_demo.dart
+            📁 linux
+              📄 CMakeLists.txt
+              📁 flutter
+                📄 CMakeLists.txt
+                📄 generated_plugins.cmake
+                📄 generated_plugin_registrant.cc
+                📄 generated_plugin_registrant.h
+              📄 main.cc
+              📄 my_application.cc
+              📄 my_application.h
+            📁 macos
+              📁 Flutter
+                📄 Flutter-Debug.xcconfig
+                📄 Flutter-Release.xcconfig
+              📁 Runner
+                📄 AppDelegate.swift
+                📁 Assets.xcassets
+                  📁 AppIcon.appiconset
+                    📄 Contents.json
+                📁 Base.lproj
+                  📄 MainMenu.xib
+                📁 Configs
+                  📄 AppInfo.xcconfig
+                  📄 Debug.xcconfig
+                  📄 Release.xcconfig
+                  📄 Warnings.xcconfig
+                📄 DebugProfile.entitlements
+                📄 Info.plist
+                📄 MainFlutterWindow.swift
+                📄 Release.entitlements
+              📁 Runner.xcodeproj
+                📄 project.pbxproj
+                📁 project.xcworkspace
+                  📁 xcshareddata
+                    📄 IDEWorkspaceChecks.plist
+                📁 xcshareddata
+                  📁 xcschemes
+                    📄 Runner.xcscheme
+              📁 Runner.xcworkspace
+                📄 contents.xcworkspacedata
+                📁 xcshareddata
+                  📄 IDEWorkspaceChecks.plist
+              📁 RunnerTests
+                📄 RunnerTests.swift
+            📄 pubspec.yaml
+            📄 README.md
+            📁 screenshots
+            📁 web
+              📁 icons
+              📄 index.html
+              📄 manifest.json
+            📁 windows
+              📄 CMakeLists.txt
+              📁 flutter
+                📄 CMakeLists.txt
+                📄 generated_plugins.cmake
+                📄 generated_plugin_registrant.cc
+                📄 generated_plugin_registrant.h
+              📁 runner
+                📄 CMakeLists.txt
+                📄 flutter_window.cpp
+                📄 flutter_window.h
+                📄 main.cpp
+                📄 resource.h
+                📁 resources
+                📄 runner.exe.manifest
+                📄 Runner.rc
+                📄 utils.cpp
+                📄 utils.h
+                📄 win32_window.cpp
+                📄 win32_window.h
+          📁 ios
+            📁 file_picker
+              📄 Package.resolved
+              📄 Package.swift
+              📁 Sources
+                📁 file_picker
+                  📄 FileInfo.m
+                  📄 FilePickerPlugin.m
+                  📄 FilePickerUtils.m
+                  📄 ImageUtils.m
+                  📁 include
+                    📁 file_picker
+                      📄 FileInfo.h
+                      📄 FilePickerPlugin.h
+                      📄 FilePickerUtils.h
+                      📄 ImageUtils.h
+                    📄 file_picker-umbrella.h
+                    📄 file_picker.modulemap
+                  📄 PrivacyInfo.xcprivacy
+            📄 file_picker.podspec
+          📁 lib
+            📄 file_picker.dart
+            📁 src
+              📄 exceptions.dart
+              📄 file_picker.dart
+              📄 file_picker_io.dart
+              📄 file_picker_macos.dart
+              📄 file_picker_result.dart
+              📁 linux
+                📄 file_picker_linux.dart
+                📄 filters.dart
+                📄 xdp_filechooser.dart
+                📄 xdp_request.dart
+              📄 platform_file.dart
+              📄 utils.dart
+              📁 windows
+                📄 file_picker_windows.dart
+                📄 file_picker_windows_ffi_types.dart
+                📄 file_picker_windows_stub.dart
+            📁 _internal
+              📄 file_picker_web.dart
+          📄 LICENSE
+          📁 macos
+            📁 file_picker
+              📄 Package.swift
+              📁 Sources
+                📁 file_picker
+                  📄 FilePickerPlugin.swift
+                  📄 PrivacyInfo.xcprivacy
+            📄 file_picker.podspec
+          📄 pubspec.yaml
+          📄 README.md
+          📁 test
+            📄 common.dart
+            📄 file_picker_macos_test.dart
+            📄 file_picker_utils_test.dart
+            📄 file_picker_windows_test.dart
+            📁 linux
+              📄 xdp_filter_test.dart
+            📁 test_files
+              📄 test.yml
+        📁 file_selector_linux
+          📄 AUTHORS
+          📄 CHANGELOG.md
+          📁 example
+            📁 lib
+              📄 get_directory_page.dart
+              📄 get_multiple_directories_page.dart
+              📄 home_page.dart
+              📄 main.dart
+              📄 open_image_page.dart
+              📄 open_multiple_images_page.dart
+              📄 open_text_page.dart
+              📄 save_text_page.dart
+            📁 linux
+              📄 CMakeLists.txt
+              📁 flutter
+                📄 CMakeLists.txt
+                📄 generated_plugins.cmake
+              📄 main.cc
+              📄 my_application.cc
+              📄 my_application.h
+            📄 pubspec.yaml
+            📄 README.md
+          📁 lib
+            📄 file_selector_linux.dart
+            📁 src
+              📄 messages.g.dart
+          📄 LICENSE
+          📁 linux
+            📄 CMakeLists.txt
+            📄 file_selector_plugin.cc
+            📄 file_selector_plugin_private.h
+            📁 include
+              📁 file_selector_linux
+                📄 file_selector_plugin.h
+            📄 messages.g.cc
+            📄 messages.g.h
+            📁 test
+              📄 file_selector_plugin_test.cc
+              📄 test_main.cc
+          📁 pigeons
+            📄 copyright.txt
+            📄 messages.dart
+          📄 pubspec.yaml
+          📄 README.md
+          📁 test
+            📄 file_selector_linux_test.dart
+        📁 image_picker_linux
+          📄 AUTHORS
+          📄 CHANGELOG.md
+          📁 example
+            📁 lib
+              📄 main.dart
+            📁 linux
+              📄 CMakeLists.txt
+              📁 flutter
+                📄 CMakeLists.txt
+                📄 generated_plugins.cmake
+              📄 main.cc
+              📄 my_application.cc
+              📄 my_application.h
+            📄 pubspec.yaml
+            📄 README.md
+          📁 lib
+            📄 image_picker_linux.dart
+          📄 LICENSE
+          📄 pubspec.yaml
+          📄 README.md
+          📁 test
+            📄 image_picker_linux_test.dart
+            📄 image_picker_linux_test.mocks.dart
+        📁 path_provider_linux
+          📄 AUTHORS
+          📄 CHANGELOG.md
+          📁 example
+            📁 integration_test
+              📄 path_provider_test.dart
+            📁 lib
+              📄 main.dart
+            📁 linux
+              📄 CMakeLists.txt
+              📁 flutter
+                📄 CMakeLists.txt
+                📄 generated_plugins.cmake
+              📄 main.cc
+              📄 my_application.cc
+              📄 my_application.h
+            📄 pubspec.yaml
+            📄 README.md
+            📁 test_driver
+              📄 integration_test.dart
+          📁 lib
+            📄 path_provider_linux.dart
+            📁 src
+              📄 get_application_id.dart
+              📄 get_application_id_real.dart
+              📄 get_application_id_stub.dart
+              📄 path_provider_linux.dart
+          📄 LICENSE
+          📄 pubspec.yaml
+          📄 README.md
+          📁 test
+            📄 get_application_id_test.dart
+            📄 path_provider_linux_test.dart
+        📁 shared_preferences_linux
+          📄 AUTHORS
+          📄 CHANGELOG.md
+          📁 example
+            📁 integration_test
+              📄 shared_preferences_test.dart
+            📁 lib
+              📄 main.dart
+            📁 linux
+              📄 CMakeLists.txt
+              📁 flutter
+                📄 CMakeLists.txt
+                📄 generated_plugins.cmake
+              📄 main.cc
+              📄 my_application.cc
+              📄 my_application.h
+            📄 pubspec.yaml
+            📄 README.md
+            📁 test_driver
+              📄 integration_test.dart
+          📁 lib
+            📄 shared_preferences_linux.dart
+          📄 LICENSE
+          📄 pubspec.yaml
+          📄 README.md
+          📁 test
+            📄 fake_path_provider_linux.dart
+            📄 legacy_shared_preferences_linux_test.dart
+            📄 shared_preferences_linux_async_test.dart
+        📁 share_plus
+          📁 android
+            📄 build.gradle
+            📄 gradle.properties
+            📄 settings.gradle
+            📁 src
+              📁 main
+                📄 AndroidManifest.xml
+                📁 kotlin
+                  📁 dev
+                    📁 fluttercommunity
+                      📁 plus
+                        📁 share
+                          📄 MethodCallHandler.kt
+                          📄 Share.kt
+                          📄 ShareFileProvider.kt
+                          📄 SharePlusPendingIntent.kt
+                          📄 SharePlusPlugin.kt
+                          📄 ShareSuccessManager.kt
+                📁 res
+                  📁 xml
+                    📄 flutter_share_file_paths.xml
+          📄 CHANGELOG.md
+          📁 example
+            📁 android
+              📁 app
+                📄 build.gradle
+                📁 src
+                  📁 main
+                    📄 AndroidManifest.xml
+                    📁 java
+                      📁 io
+                        📁 flutter
+                          📁 plugins
+                    📁 res
+                      📁 mipmap-hdpi
+                      📁 mipmap-mdpi
+                      📁 mipmap-xhdpi
+                      📁 mipmap-xxhdpi
+                      📁 mipmap-xxxhdpi
+              📄 build.gradle
+              📁 gradle
+                📁 wrapper
+                  📄 gradle-wrapper.properties
+              📄 gradle.properties
+              📄 settings.gradle
+            📁 assets
+            📁 integration_test
+              📄 share_plus_test.dart
+            📁 ios
+              📁 Flutter
+                📄 AppFrameworkInfo.plist
+                📄 Debug.xcconfig
+                📄 Release.xcconfig
+              📁 Runner
+                📄 AppDelegate.swift
+                📁 Assets.xcassets
+                  📁 AppIcon.appiconset
+                    📄 Contents.json
+                  📁 LaunchImage.imageset
+                    📄 Contents.json
+                    📄 README.md
+                📁 Base.lproj
+                  📄 LaunchScreen.storyboard
+                  📄 Main.storyboard
+                📄 Info.plist
+                📄 Runner-Bridging-Header.h
+              📁 Runner.xcodeproj
+                📄 project.pbxproj
+                📁 project.xcworkspace
+                  📄 contents.xcworkspacedata
+                  📁 xcshareddata
+                    📄 IDEWorkspaceChecks.plist
+                    📁 swiftpm
+                      📁 configuration
+                    📄 WorkspaceSettings.xcsettings
+                📁 xcshareddata
+                  📁 xcschemes
+                    📄 Runner.xcscheme
+              📁 Runner.xcworkspace
+                📄 contents.xcworkspacedata
+                📁 xcshareddata
+                  📄 IDEWorkspaceChecks.plist
+                  📁 swiftpm
+                    📁 configuration
+                  📄 WorkspaceSettings.xcsettings
+              📁 RunnerTests
+                📄 RunnerTests.swift
+            📁 lib
+              📄 excluded_activity_type.dart
+              📄 image_previews.dart
+              📄 main.dart
+            📁 linux
+              📄 CMakeLists.txt
+              📁 flutter
+                📄 CMakeLists.txt
+              📄 main.cc
+              📄 my_application.cc
+              📄 my_application.h
+            📁 macos
+              📁 Flutter
+                📄 Flutter-Debug.xcconfig
+                📄 Flutter-Release.xcconfig
+              📁 Runner
+                📄 AppDelegate.swift
+                📁 Assets.xcassets
+                  📁 AppIcon.appiconset
+                    📄 Contents.json
+                📁 Base.lproj
+                  📄 MainMenu.xib
+                📁 Configs
+                  📄 AppInfo.xcconfig
+                  📄 Debug.xcconfig
+                  📄 Release.xcconfig
+                  📄 Warnings.xcconfig
+                📄 DebugProfile.entitlements
+                📄 Info.plist
+                📄 MainFlutterWindow.swift
+                📄 Release.entitlements
+              📁 Runner.xcodeproj
+                📄 project.pbxproj
+                📁 project.xcworkspace
+                  📁 xcshareddata
+                    📄 IDEWorkspaceChecks.plist
+                    📁 swiftpm
+                      📁 configuration
+                📁 xcshareddata
+                  📁 xcschemes
+                    📄 Runner.xcscheme
+              📁 Runner.xcworkspace
+                📄 contents.xcworkspacedata
+                📁 xcshareddata
+                  📄 IDEWorkspaceChecks.plist
+                  📁 swiftpm
+                    📁 configuration
+              📁 RunnerTests
+                📄 RunnerTests.swift
+            📄 pubspec.yaml
+            📄 README.md
+            📁 test_driver
+              📄 share_plus_test.dart
+            📁 web
+              📁 icons
+              📄 index.html
+              📄 manifest.json
+            📁 windows
+              📄 CMakeLists.txt
+              📁 flutter
+                📄 CMakeLists.txt
+              📁 runner
+                📄 CMakeLists.txt
+                📄 flutter_window.cpp
+                📄 flutter_window.h
+                📄 main.cpp
+                📄 resource.h
+                📁 resources
+                📄 runner.exe.manifest
+                📄 Runner.rc
+                📄 run_loop.cpp
+                📄 run_loop.h
+                📄 utils.cpp
+                📄 utils.h
+                📄 win32_window.cpp
+                📄 win32_window.h
+          📁 ios
+            📁 share_plus
+              📄 Package.swift
+              📁 Sources
+                📁 share_plus
+                  📄 FPPSharePlusPlugin.m
+                  📁 include
+                    📁 share_plus
+                      📄 FPPSharePlusPlugin.h
+                  📄 PrivacyInfo.xcprivacy
+            📄 share_plus.podspec
+          📁 lib
+            📄 share_plus.dart
+            📁 src
+              📄 share_plus_linux.dart
+              📄 share_plus_macos.dart
+              📄 share_plus_web.dart
+              📄 share_plus_windows.dart
+              📄 windows_version_helper.dart
+          📄 LICENSE
+          📁 macos
+            📁 share_plus
+              📄 Package.swift
+              📁 Sources
+                📁 share_plus
+                  📄 PrivacyInfo.xcprivacy
+                  📄 SharePlusMacosPlugin.swift
+            📄 share_plus.podspec
+          📄 pubspec.yaml
+          📄 README.md
+          📁 test
+            📄 share_plus_linux_test.dart
+            📄 share_plus_test.dart
+            📄 share_plus_windows_test.dart
+            📄 url_launcher_mock.dart
+          📁 windows
+            📄 CMakeLists.txt
+            📁 include
+              📁 share_plus
+                📄 share_plus_windows_plugin_c_api.h
+            📄 share_plus_plugin.cpp
+            📄 share_plus_plugin_c_api.cpp
+            📄 share_plus_windows_plugin.h
+            📄 vector.h
+        📁 url_launcher_linux
+          📄 AUTHORS
+          📄 CHANGELOG.md
+          📁 example
+            📁 integration_test
+              📄 url_launcher_test.dart
+            📁 lib
+              📄 main.dart
+            📁 linux
+              📄 CMakeLists.txt
+              📁 flutter
+                📄 CMakeLists.txt
+                📄 generated_plugins.cmake
+              📄 main.cc
+              📄 my_application.cc
+              📄 my_application.h
+            📄 pubspec.yaml
+            📄 README.md
+            📁 test_driver
+              📄 integration_test.dart
+          📁 lib
+            📁 src
+              📄 messages.g.dart
+            📄 url_launcher_linux.dart
+          📄 LICENSE
+          📁 linux
+            📄 CMakeLists.txt
+            📁 include
+              📁 url_launcher_linux
+                📄 url_launcher_plugin.h
+            📄 messages.g.cc
+            📄 messages.g.h
+            📁 test
+              📄 url_launcher_linux_test.cc
+            📄 url_launcher_plugin.cc
+            📄 url_launcher_plugin_private.h
+          📁 pigeons
+            📄 copyright.txt
+            📄 messages.dart
+          📄 pubspec.yaml
+          📄 README.md
+          📁 test
+            📄 url_launcher_linux_test.dart
+    📄 generated_plugins.cmake
+    📄 generated_plugin_registrant.cc
+    📄 generated_plugin_registrant.h
+  📁 runner
+    📄 CMakeLists.txt
+    📄 main.cc
+    📄 my_application.cc
+    📄 my_application.h
+📁 macos
+  📁 Flutter
+    📁 ephemeral
+      📄 Flutter-Generated.xcconfig
+      📄 flutter_export_environment.sh
+    📄 Flutter-Debug.xcconfig
+    📄 Flutter-Release.xcconfig
+    📄 GeneratedPluginRegistrant.swift
+  📁 Runner
+    📄 AppDelegate.swift
+    📁 Assets.xcassets
+      📁 AppIcon.appiconset
+        📄 Contents.json
+    📁 Base.lproj
+      📄 MainMenu.xib
+    📁 Configs
+      📄 AppInfo.xcconfig
+      📄 Debug.xcconfig
+      📄 Release.xcconfig
+      📄 Warnings.xcconfig
+    📄 DebugProfile.entitlements
+    📄 Info.plist
+    📄 MainFlutterWindow.swift
+    📄 Release.entitlements
+  📁 Runner.xcodeproj
+    📄 project.pbxproj
+    📁 project.xcworkspace
+      📁 xcshareddata
+        📄 IDEWorkspaceChecks.plist
+    📁 xcshareddata
+      📁 xcschemes
+        📄 Runner.xcscheme
+  📁 Runner.xcworkspace
+    📄 contents.xcworkspacedata
+    📁 xcshareddata
+      📄 IDEWorkspaceChecks.plist
+  📁 RunnerTests
+    📄 RunnerTests.swift
+📄 pubspec.lock
+📄 pubspec.yaml
+📄 README.md
+📄 terminalcontext.txt
+📁 test
+  📄 widget_test.dart
+📄 USAGE.md
+📁 web
+  📁 icons
+  📄 index.html
+  📄 manifest.json
+📁 windows
+  📄 CMakeLists.txt
+  📁 flutter
+    📄 CMakeLists.txt
+    📁 ephemeral
+      📁 .plugin_symlinks
+        📁 file_picker
+          📄 analysis_options.yaml
+          📁 android
+            📄 build.gradle
+            📁 gradle
+              📁 wrapper
+                📄 gradle-wrapper.properties
+            📄 proguard-rules.pro
+            📄 settings.gradle
+            📁 src
+              📁 main
+                📄 AndroidManifest.xml
+                📁 kotlin
+                  📁 com
+                    📁 mr
+                      📁 flutter
+                        📁 plugin
+                          📁 filepicker
+                            📄 FileInfo.kt
+                            📄 FilePickerDelegate.kt
+                            📄 FilePickerPlugin.kt
+                            📄 FileUtils.kt
+                            📄 MethodResultWrapper.kt
+          📄 CHANGELOG.md
+          📄 CONTRIBUTING.md
+          📁 example
+            📄 analysis_options.yaml
+            📁 android
+              📁 app
+                📄 build.gradle.kts
+                📁 src
+                  📁 debug
+                    📄 AndroidManifest.xml
+                  📁 main
+                    📄 AndroidManifest.xml
+                    📁 kotlin
+                      📁 com
+                        📁 mr
+                          📁 flutter
+                            📁 plugin
+                              📁 filepicker
+                                📁 file_picker_example
+                                  📄 MainActivity.kt
+                    📁 res
+                      📁 drawable
+                        📄 launch_background.xml
+                      📁 drawable-v21
+                        📄 launch_background.xml
+                      📁 mipmap-hdpi
+                      📁 mipmap-mdpi
+                      📁 mipmap-xhdpi
+                      📁 mipmap-xxhdpi
+                      📁 mipmap-xxxhdpi
+                      📁 values
+                        📄 styles.xml
+                      📁 values-night
+                        📄 styles.xml
+                  📁 profile
+                    📄 AndroidManifest.xml
+              📄 build.gradle.kts
+              📁 gradle
+                📁 wrapper
+                  📄 gradle-wrapper.properties
+              📄 gradle.properties
+              📄 settings.gradle.kts
+            📁 ios
+              📁 Flutter
+                📄 AppFrameworkInfo.plist
+                📄 Debug.xcconfig
+                📄 Release.xcconfig
+              📄 gpxgenerator_path.gpx
+              📁 Runner
+                📄 AppDelegate.h
+                📄 AppDelegate.m
+                📄 AppDelegate.swift
+                📁 Assets.xcassets
+                  📁 AppIcon.appiconset
+                    📄 Contents.json
+                  📁 LaunchImage.imageset
+                    📄 Contents.json
+                    📄 README.md
+                📁 Base.lproj
+                  📄 LaunchScreen.storyboard
+                  📄 Main.storyboard
+                📄 File.swift
+                📄 Info.plist
+                📄 main.m
+                📄 Runner-Bridging-Header.h
+              📁 Runner.xcodeproj
+                📄 project.pbxproj
+                📁 project.xcworkspace
+                  📄 contents.xcworkspacedata
+                  📁 xcshareddata
+                    📄 IDEWorkspaceChecks.plist
+                    📁 swiftpm
+                      📄 Package.resolved
+                    📄 WorkspaceSettings.xcsettings
+                📁 xcshareddata
+                  📁 xcschemes
+                    📄 Runner.xcscheme
+              📁 Runner.xcworkspace
+                📄 contents.xcworkspacedata
+                📁 xcshareddata
+                  📄 IDEWorkspaceChecks.plist
+                  📁 swiftpm
+                    📄 Package.resolved
+                  📄 WorkspaceSettings.xcsettings
+            📁 lib
+              📄 main.dart
+              📁 src
+                📄 file_picker_demo.dart
+            📁 linux
+              📄 CMakeLists.txt
+              📁 flutter
+                📄 CMakeLists.txt
+                📄 generated_plugins.cmake
+                📄 generated_plugin_registrant.cc
+                📄 generated_plugin_registrant.h
+              📄 main.cc
+              📄 my_application.cc
+              📄 my_application.h
+            📁 macos
+              📁 Flutter
+                📄 Flutter-Debug.xcconfig
+                📄 Flutter-Release.xcconfig
+              📁 Runner
+                📄 AppDelegate.swift
+                📁 Assets.xcassets
+                  📁 AppIcon.appiconset
+                    📄 Contents.json
+                📁 Base.lproj
+                  📄 MainMenu.xib
+                📁 Configs
+                  📄 AppInfo.xcconfig
+                  📄 Debug.xcconfig
+                  📄 Release.xcconfig
+                  📄 Warnings.xcconfig
+                📄 DebugProfile.entitlements
+                📄 Info.plist
+                📄 MainFlutterWindow.swift
+                📄 Release.entitlements
+              📁 Runner.xcodeproj
+                📄 project.pbxproj
+                📁 project.xcworkspace
+                  📁 xcshareddata
+                    📄 IDEWorkspaceChecks.plist
+                📁 xcshareddata
+                  📁 xcschemes
+                    📄 Runner.xcscheme
+              📁 Runner.xcworkspace
+                📄 contents.xcworkspacedata
+                📁 xcshareddata
+                  📄 IDEWorkspaceChecks.plist
+              📁 RunnerTests
+                📄 RunnerTests.swift
+            📄 pubspec.yaml
+            📄 README.md
+            📁 screenshots
+            📁 web
+              📁 icons
+              📄 index.html
+              📄 manifest.json
+            📁 windows
+              📄 CMakeLists.txt
+              📁 flutter
+                📄 CMakeLists.txt
+                📄 generated_plugins.cmake
+                📄 generated_plugin_registrant.cc
+                📄 generated_plugin_registrant.h
+              📁 runner
+                📄 CMakeLists.txt
+                📄 flutter_window.cpp
+                📄 flutter_window.h
+                📄 main.cpp
+                📄 resource.h
+                📁 resources
+                📄 runner.exe.manifest
+                📄 Runner.rc
+                📄 utils.cpp
+                📄 utils.h
+                📄 win32_window.cpp
+                📄 win32_window.h
+          📁 ios
+            📁 file_picker
+              📄 Package.resolved
+              📄 Package.swift
+              📁 Sources
+                📁 file_picker
+                  📄 FileInfo.m
+                  📄 FilePickerPlugin.m
+                  📄 FilePickerUtils.m
+                  📄 ImageUtils.m
+                  📁 include
+                    📁 file_picker
+                      📄 FileInfo.h
+                      📄 FilePickerPlugin.h
+                      📄 FilePickerUtils.h
+                      📄 ImageUtils.h
+                    📄 file_picker-umbrella.h
+                    📄 file_picker.modulemap
+                  📄 PrivacyInfo.xcprivacy
+            📄 file_picker.podspec
+          📁 lib
+            📄 file_picker.dart
+            📁 src
+              📄 exceptions.dart
+              📄 file_picker.dart
+              📄 file_picker_io.dart
+              📄 file_picker_macos.dart
+              📄 file_picker_result.dart
+              📁 linux
+                📄 file_picker_linux.dart
+                📄 filters.dart
+                📄 xdp_filechooser.dart
+                📄 xdp_request.dart
+              📄 platform_file.dart
+              📄 utils.dart
+              📁 windows
+                📄 file_picker_windows.dart
+                📄 file_picker_windows_ffi_types.dart
+                📄 file_picker_windows_stub.dart
+            📁 _internal
+              📄 file_picker_web.dart
+          📄 LICENSE
+          📁 macos
+            📁 file_picker
+              📄 Package.swift
+              📁 Sources
+                📁 file_picker
+                  📄 FilePickerPlugin.swift
+                  📄 PrivacyInfo.xcprivacy
+            📄 file_picker.podspec
+          📄 pubspec.yaml
+          📄 README.md
+          📁 test
+            📄 common.dart
+            📄 file_picker_macos_test.dart
+            📄 file_picker_utils_test.dart
+            📄 file_picker_windows_test.dart
+            📁 linux
+              📄 xdp_filter_test.dart
+            📁 test_files
+              📄 test.yml
+        📁 file_selector_windows
+          📄 AUTHORS
+          📄 CHANGELOG.md
+          📁 example
+            📁 lib
+              📄 get_directory_page.dart
+              📄 get_multiple_directories_page.dart
+              📄 home_page.dart
+              📄 main.dart
+              📄 open_image_page.dart
+              📄 open_multiple_images_page.dart
+              📄 open_text_page.dart
+              📄 save_text_page.dart
+            📄 pubspec.yaml
+            📄 README.md
+            📁 windows
+              📄 CMakeLists.txt
+              📁 flutter
+                📄 CMakeLists.txt
+                📄 generated_plugins.cmake
+              📁 runner
+                📄 CMakeLists.txt
+                📄 flutter_window.cpp
+                📄 flutter_window.h
+                📄 main.cpp
+                📄 resource.h
+                📁 resources
+                📄 runner.exe.manifest
+                📄 Runner.rc
+                📄 utils.cpp
+                📄 utils.h
+                📄 win32_window.cpp
+                📄 win32_window.h
+          📁 lib
+            📄 file_selector_windows.dart
+            📁 src
+              📄 messages.g.dart
+          📄 LICENSE
+          📁 pigeons
+            📄 copyright.txt
+            📄 messages.dart
+          📄 pubspec.yaml
+          📄 README.md
+          📁 test
+            📄 file_selector_windows_test.dart
+          📁 windows
+            📄 CMakeLists.txt
+            📄 file_dialog_controller.cpp
+            📄 file_dialog_controller.h
+            📄 file_selector_plugin.cpp
+            📄 file_selector_plugin.h
+            📄 file_selector_windows.cpp
+            📁 include
+              📁 file_selector_windows
+                📄 file_selector_windows.h
+            📄 messages.g.cpp
+            📄 messages.g.h
+            📄 string_utils.cpp
+            📄 string_utils.h
+            📁 test
+              📄 file_selector_plugin_test.cpp
+              📄 test_file_dialog_controller.cpp
+              📄 test_file_dialog_controller.h
+              📄 test_main.cpp
+              📄 test_utils.cpp
+              📄 test_utils.h
+        📁 image_picker_windows
+          📄 AUTHORS
+          📄 CHANGELOG.md
+          📁 example
+            📁 lib
+              📄 main.dart
+            📄 pubspec.yaml
+            📄 README.md
+            📁 windows
+              📄 CMakeLists.txt
+              📁 flutter
+                📄 CMakeLists.txt
+                📄 generated_plugins.cmake
+              📁 runner
+                📄 CMakeLists.txt
+                📄 flutter_window.cpp
+                📄 flutter_window.h
+                📄 main.cpp
+                📄 resource.h
+                📁 resources
+                📄 runner.exe.manifest
+                📄 Runner.rc
+                📄 utils.cpp
+                📄 utils.h
+                📄 win32_window.cpp
+                📄 win32_window.h
+          📁 lib
+            📄 image_picker_windows.dart
+          📄 LICENSE
+          📄 pubspec.yaml
+          📄 README.md
+          📁 test
+            📄 image_picker_windows_test.dart
+            📄 image_picker_windows_test.mocks.dart
+        📁 path_provider_windows
+          📄 AUTHORS
+          📄 CHANGELOG.md
+          📁 example
+            📁 integration_test
+              📄 path_provider_test.dart
+            📁 lib
+              📄 main.dart
+            📄 pubspec.yaml
+            📄 README.md
+            📁 test_driver
+              📄 integration_test.dart
+            📁 windows
+              📄 CMakeLists.txt
+              📁 flutter
+                📄 CMakeLists.txt
+                📄 generated_plugins.cmake
+              📁 runner
+                📄 CMakeLists.txt
+                📄 flutter_window.cpp
+                📄 flutter_window.h
+                📄 main.cpp
+                📄 resource.h
+                📁 resources
+                📄 runner.exe.manifest
+                📄 Runner.rc
+                📄 run_loop.cpp
+                📄 run_loop.h
+                📄 utils.cpp
+                📄 utils.h
+                📄 win32_window.cpp
+                📄 win32_window.h
+          📁 lib
+            📄 path_provider_windows.dart
+            📁 src
+              📄 folders.dart
+              📄 folders_stub.dart
+              📄 guid.dart
+              📄 path_provider_windows_real.dart
+              📄 path_provider_windows_stub.dart
+              📄 win32_wrappers.dart
+          📄 LICENSE
+          📄 pubspec.yaml
+          📄 README.md
+          📁 test
+            📄 guid_test.dart
+            📄 path_provider_windows_test.dart
+        📁 shared_preferences_windows
+          📄 AUTHORS
+          📄 CHANGELOG.md
+          📁 example
+            📄 AUTHORS
+            📁 integration_test
+              📄 shared_preferences_test.dart
+            📁 lib
+              📄 main.dart
+            📄 LICENSE
+            📄 pubspec.yaml
+            📄 README.md
+            📁 test_driver
+              📄 integration_test.dart
+            📁 windows
+              📄 CMakeLists.txt
+              📁 flutter
+                📄 CMakeLists.txt
+                📄 generated_plugins.cmake
+              📁 runner
+                📄 CMakeLists.txt
+                📄 flutter_window.cpp
+                📄 flutter_window.h
+                📄 main.cpp
+                📄 resource.h
+                📁 resources
+                📄 runner.exe.manifest
+                📄 Runner.rc
+                📄 run_loop.cpp
+                📄 run_loop.h
+                📄 utils.cpp
+                📄 utils.h
+                📄 win32_window.cpp
+                📄 win32_window.h
+          📁 lib
+            📄 shared_preferences_windows.dart
+          📄 LICENSE
+          📄 pubspec.yaml
+          📄 README.md
+          📁 test
+            📄 fake_path_provider_windows.dart
+            📄 legacy_shared_preferences_windows_test.dart
+            📄 shared_preferences_windows_async_test.dart
+        📁 share_plus
+          📁 android
+            📄 build.gradle
+            📄 gradle.properties
+            📄 settings.gradle
+            📁 src
+              📁 main
+                📄 AndroidManifest.xml
+                📁 kotlin
+                  📁 dev
+                    📁 fluttercommunity
+                      📁 plus
+                        📁 share
+                          📄 MethodCallHandler.kt
+                          📄 Share.kt
+                          📄 ShareFileProvider.kt
+                          📄 SharePlusPendingIntent.kt
+                          📄 SharePlusPlugin.kt
+                          📄 ShareSuccessManager.kt
+                📁 res
+                  📁 xml
+                    📄 flutter_share_file_paths.xml
+          📄 CHANGELOG.md
+          📁 example
+            📁 android
+              📁 app
+                📄 build.gradle
+                📁 src
+                  📁 main
+                    📄 AndroidManifest.xml
+                    📁 java
+                      📁 io
+                        📁 flutter
+                          📁 plugins
+                    📁 res
+                      📁 mipmap-hdpi
+                      📁 mipmap-mdpi
+                      📁 mipmap-xhdpi
+                      📁 mipmap-xxhdpi
+                      📁 mipmap-xxxhdpi
+              📄 build.gradle
+              📁 gradle
+                📁 wrapper
+                  📄 gradle-wrapper.properties
+              📄 gradle.properties
+              📄 settings.gradle
+            📁 assets
+            📁 integration_test
+              📄 share_plus_test.dart
+            📁 ios
+              📁 Flutter
+                📄 AppFrameworkInfo.plist
+                📄 Debug.xcconfig
+                📄 Release.xcconfig
+              📁 Runner
+                📄 AppDelegate.swift
+                📁 Assets.xcassets
+                  📁 AppIcon.appiconset
+                    📄 Contents.json
+                  📁 LaunchImage.imageset
+                    📄 Contents.json
+                    📄 README.md
+                📁 Base.lproj
+                  📄 LaunchScreen.storyboard
+                  📄 Main.storyboard
+                📄 Info.plist
+                📄 Runner-Bridging-Header.h
+              📁 Runner.xcodeproj
+                📄 project.pbxproj
+                📁 project.xcworkspace
+                  📄 contents.xcworkspacedata
+                  📁 xcshareddata
+                    📄 IDEWorkspaceChecks.plist
+                    📁 swiftpm
+                      📁 configuration
+                    📄 WorkspaceSettings.xcsettings
+                📁 xcshareddata
+                  📁 xcschemes
+                    📄 Runner.xcscheme
+              📁 Runner.xcworkspace
+                📄 contents.xcworkspacedata
+                📁 xcshareddata
+                  📄 IDEWorkspaceChecks.plist
+                  📁 swiftpm
+                    📁 configuration
+                  📄 WorkspaceSettings.xcsettings
+              📁 RunnerTests
+                📄 RunnerTests.swift
+            📁 lib
+              📄 excluded_activity_type.dart
+              📄 image_previews.dart
+              📄 main.dart
+            📁 linux
+              📄 CMakeLists.txt
+              📁 flutter
+                📄 CMakeLists.txt
+              📄 main.cc
+              📄 my_application.cc
+              📄 my_application.h
+            📁 macos
+              📁 Flutter
+                📄 Flutter-Debug.xcconfig
+                📄 Flutter-Release.xcconfig
+              📁 Runner
+                📄 AppDelegate.swift
+                📁 Assets.xcassets
+                  📁 AppIcon.appiconset
+                    📄 Contents.json
+                📁 Base.lproj
+                  📄 MainMenu.xib
+                📁 Configs
+                  📄 AppInfo.xcconfig
+                  📄 Debug.xcconfig
+                  📄 Release.xcconfig
+                  📄 Warnings.xcconfig
+                📄 DebugProfile.entitlements
+                📄 Info.plist
+                📄 MainFlutterWindow.swift
+                📄 Release.entitlements
+              📁 Runner.xcodeproj
+                📄 project.pbxproj
+                📁 project.xcworkspace
+                  📁 xcshareddata
+                    📄 IDEWorkspaceChecks.plist
+                    📁 swiftpm
+                      📁 configuration
+                📁 xcshareddata
+                  📁 xcschemes
+                    📄 Runner.xcscheme
+              📁 Runner.xcworkspace
+                📄 contents.xcworkspacedata
+                📁 xcshareddata
+                  📄 IDEWorkspaceChecks.plist
+                  📁 swiftpm
+                    📁 configuration
+              📁 RunnerTests
+                📄 RunnerTests.swift
+            📄 pubspec.yaml
+            📄 README.md
+            📁 test_driver
+              📄 share_plus_test.dart
+            📁 web
+              📁 icons
+              📄 index.html
+              📄 manifest.json
+            📁 windows
+              📄 CMakeLists.txt
+              📁 flutter
+                📄 CMakeLists.txt
+              📁 runner
+                📄 CMakeLists.txt
+                📄 flutter_window.cpp
+                📄 flutter_window.h
+                📄 main.cpp
+                📄 resource.h
+                📁 resources
+                📄 runner.exe.manifest
+                📄 Runner.rc
+                📄 run_loop.cpp
+                📄 run_loop.h
+                📄 utils.cpp
+                📄 utils.h
+                📄 win32_window.cpp
+                📄 win32_window.h
+          📁 ios
+            📁 share_plus
+              📄 Package.swift
+              📁 Sources
+                📁 share_plus
+                  📄 FPPSharePlusPlugin.m
+                  📁 include
+                    📁 share_plus
+                      📄 FPPSharePlusPlugin.h
+                  📄 PrivacyInfo.xcprivacy
+            📄 share_plus.podspec
+          📁 lib
+            📄 share_plus.dart
+            📁 src
+              📄 share_plus_linux.dart
+              📄 share_plus_macos.dart
+              📄 share_plus_web.dart
+              📄 share_plus_windows.dart
+              📄 windows_version_helper.dart
+          📄 LICENSE
+          📁 macos
+            📁 share_plus
+              📄 Package.swift
+              📁 Sources
+                📁 share_plus
+                  📄 PrivacyInfo.xcprivacy
+                  📄 SharePlusMacosPlugin.swift
+            📄 share_plus.podspec
+          📄 pubspec.yaml
+          📄 README.md
+          📁 test
+            📄 share_plus_linux_test.dart
+            📄 share_plus_test.dart
+            📄 share_plus_windows_test.dart
+            📄 url_launcher_mock.dart
+          📁 windows
+            📄 CMakeLists.txt
+            📁 include
+              📁 share_plus
+                📄 share_plus_windows_plugin_c_api.h
+            📄 share_plus_plugin.cpp
+            📄 share_plus_plugin_c_api.cpp
+            📄 share_plus_windows_plugin.h
+            📄 vector.h
+        📁 url_launcher_windows
+          📄 AUTHORS
+          📄 CHANGELOG.md
+          📁 example
+            📁 integration_test
+              📄 url_launcher_test.dart
+            📁 lib
+              📄 main.dart
+            📄 pubspec.yaml
+            📄 README.md
+            📁 test_driver
+              📄 integration_test.dart
+            📁 windows
+              📄 CMakeLists.txt
+              📁 flutter
+                📄 CMakeLists.txt
+                📄 generated_plugins.cmake
+              📁 runner
+                📄 CMakeLists.txt
+                📄 flutter_window.cpp
+                📄 flutter_window.h
+                📄 main.cpp
+                📄 resource.h
+                📁 resources
+                📄 runner.exe.manifest
+                📄 Runner.rc
+                📄 run_loop.cpp
+                📄 run_loop.h
+                📄 utils.cpp
+                📄 utils.h
+                📄 win32_window.cpp
+                📄 win32_window.h
+          📁 lib
+            📁 src
+              📄 messages.g.dart
+            📄 url_launcher_windows.dart
+          📄 LICENSE
+          📁 pigeons
+            📄 copyright.txt
+            📄 messages.dart
+          📄 pubspec.yaml
+          📄 README.md
+          📁 test
+            📄 url_launcher_windows_test.dart
+          📁 windows
+            📄 CMakeLists.txt
+            📁 include
+              📁 url_launcher_windows
+                📄 url_launcher_windows.h
+            📄 messages.g.cpp
+            📄 messages.g.h
+            📄 system_apis.cpp
+            📄 system_apis.h
+            📁 test
+              📄 url_launcher_windows_test.cpp
+            📄 url_launcher_plugin.cpp
+            📄 url_launcher_plugin.h
+            📄 url_launcher_windows.cpp
+      📄 generated_config.cmake
+    📄 generated_plugins.cmake
+    📄 generated_plugin_registrant.cc
+    📄 generated_plugin_registrant.h
+  📁 runner
+    📄 CMakeLists.txt
+    📄 flutter_window.cpp
+    📄 flutter_window.h
+    📄 main.cpp
+    📄 resource.h
+    📁 resources
+    📄 runner.exe.manifest
+    📄 Runner.rc
+    📄 utils.cpp
+    📄 utils.h
+    📄 win32_window.cpp
+    📄 win32_window.h
+
+
+=== Terminal Context from Terminal: powershell ===
+
+Last Command: 
+
+Output:
+ivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138759974, downTime=138759924, phoneEventTime=٢٠:٤٣:٤١.٨٨٧ 
+} moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138762358, downTime=138762358, phoneEventTime=٢٠:٤٣:٤٤.٢٧٠ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138762408, downTime=138762358, phoneEventTime=٢٠:٤٣:٤٤.٣٢٠ 
+} moveCount:0
+W/WindowOnBackDispatcher(31783): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher(31783): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138763024, downTime=138763024, phoneEventTime=٢٠:٤٣:٤٤.٩٣٦ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138763057, downTime=138763024, phoneEventTime=٢٠:٤٣:٤٤.٩٦٩ 
+} moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138764375, downTime=138764375, phoneEventTime=٢٠:٤٣:٤٦.٢٨٨ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138764424, downTime=138764375, phoneEventTime=٢٠:٤٣:٤٦.٣٣٧ 
+} moveCount:0
+W/WindowOnBackDispatcher(31783): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher(31783): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138765057, downTime=138765057, phoneEventTime=٢٠:٤٣:٤٦.٩٧٠ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138765124, downTime=138765057, phoneEventTime=٢٠:٤٣:٤٧.٠٣٧ 
+} moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138766308, downTime=138766308, phoneEventTime=٢٠:٤٣:٤٨.٢٢١ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138766358, downTime=138766308, phoneEventTime=٢٠:٤٣:٤٨.٢٧٠ 
+} moveCount:0
+W/WindowOnBackDispatcher(31783): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher(31783): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138766957, downTime=138766957, phoneEventTime=٢٠:٤٣:٤٨.٨٦٩ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138766991, downTime=138766957, phoneEventTime=٢٠:٤٣:٤٨.٩٠٤ 
+} moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138770241, downTime=138770241, phoneEventTime=٢٠:٤٣:٥٢.١٥٣ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138770441, downTime=138770241, phoneEventTime=٢٠:٤٣:٥٢.٣٥٤ 
+} moveCount:20
+I/ScrollIdentify(31783): on fling
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138771625, downTime=138771625, phoneEventTime=٢٠:٤٣:٥٣.٥٣٧ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138772207, downTime=138771625, phoneEventTime=٢٠:٤٣:٥٤.١١٩ 
+} moveCount:66
+I/ScrollIdentify(31783): on fling
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138772591, downTime=138772591, phoneEventTime=٢٠:٤٣:٥٤.٥٠٣ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138773057, downTime=138772591, phoneEventTime=٢٠:٤٣:٥٤.٩٦٩ 
+} moveCount:49
+
+Performing hot reload...                                                
+Reloaded 0 libraries in 768ms (compile: 96 ms, reload: 0 ms, reassemble: 224 ms).
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138786008, downTime=138786008, phoneEventTime=٢٠:٤٤:٠٧.٩٢١ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138786374, downTime=138786008, phoneEventTime=٢٠:٤٤:٠٨.٢٨٧ 
+} moveCount:40
+I/ScrollIdentify(31783): on fling
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138791358, downTime=138791358, phoneEventTime=٢٠:٤٤:١٣.٢٧٠ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138791441, downTime=138791358, phoneEventTime=٢٠:٤٤:١٣.٣٥٣ 
+} moveCount:0
+W/WindowOnBackDispatcher(31783): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher(31783): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138792391, downTime=138792391, phoneEventTime=٢٠:٤٤:١٤.٣٠٣ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138792457, downTime=138792391, phoneEventTime=٢٠:٤٤:١٤.٣٧٠ 
+} moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138794691, downTime=138794691, phoneEventTime=٢٠:٤٤:١٦.٦٠٤ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138794757, downTime=138794691, phoneEventTime=٢٠:٤٤:١٦.٦٦٩ 
+} moveCount:0
+W/WindowOnBackDispatcher(31783): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher(31783): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138797307, downTime=138797307, phoneEventTime=٢٠:٤٤:١٩.٢٢٠ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138797374, downTime=138797307, phoneEventTime=٢٠:٤٤:١٩.٢٨٧ 
+} moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138798174, downTime=138798174, phoneEventTime=٢٠:٤٤:٢٠.٠٨٦ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138798207, downTime=138798174, phoneEventTime=٢٠:٤٤:٢٠.١١٩ 
+} moveCount:0
+I/ImeTracker(31783): com.example.knowledge_vault:5025b49a: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser 
+false
+I/HandWritingStubImpl(31783): refreshLastKeyboardType: 1
+I/HandWritingStubImpl(31783): getCurrentKeyboardType: 1
+D/InputMethodManager(31783): showSoftInput() view=io.flutter.embedding.android.FlutterView{67c847e VFE...... .F....ID 0,0-720,1600 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/AssistStructure(31783): Flattened final assist data: 524 bytes, containing 1 windows, 3 views
+D/InputConnectionAdaptor(31783): The input method toggled cursor monitoring on
+D/InsetsController(31783): show(ime(), fromIme=true)
+D/ViewRootImplStubImpl(31783): requestedTypes: 8
+D/ViewRootImplStubImpl(31783): onAnimationStart
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.0
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.047435388
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.15972863
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.29134327
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.41940475
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.5336718
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.6307243
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.7106122
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.77498955
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.8260866
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.8661987
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.8974332
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.92160255
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9402113
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.95448446
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9653997
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.97372746
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.98007005
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.98489237
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.98855454
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.99133307
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.99343956
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.99503565
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9962444
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.99715936
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9978517
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.99837554
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9987718
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 1.0
+D/ViewRootImplStubImpl(31783): onAnimationEnd,canceled: false
+D/InsetsController(31783): cancelAnimation of types: 8, animType: 0, host: com.example.knowledge_vault/com.example.knowledge_vault.MainActivity invokeCallback=false reason=android.view.InsetsController.notifyFinished:1792 android.view.InsetsAnimationControlImpl.applyChangeInsets:310 android.view.InsetsController.lambda$new$3:870 android.view.InsetsController.$r8$lambda$meqKUiuVHZJFS86fhQQzBBmdABw:0 android.view.InsetsController$$ExternalSyntheticLambda11.run:0 android.view.Choreographer$CallbackRecord.run:1784 android.view.Choreographer$CallbackRecord.run:1793 android.view.Choreographer.doCallbacks:1277 android.view.Choreographer.doFrame:1150 android.view.Choreographer$FrameDisplayEventReceiver.run:1747
+I/ImeTracker(31783): com.example.knowledge_vault:5025b49a: onShown
+D/InputConnectionAdaptor(31783): The input method toggled cursor monitoring off
+D/InputConnectionAdaptor(31783): The input method toggled cursor monitoring on
+I/MIUIInput(31783): [KeyEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x48, repeatCount=0, eventTime=138808898000000, downTime=138808898000000, deviceId=-1, source=0x101, displayId=0 }, phoneEventTime=٢٠:٤٤:٣٠.٨١٠
+I/MIUIInput(31783): [KeyEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x48, repeatCount=0, eventTime=138808910000000, downTime=138808898000000, deviceId=-1, source=0x101, displayId=0 }, phoneEventTime=٢٠:٤٤:٣٠.٨٢٣
+D/InputConnectionAdaptor(31783): The input method toggled cursor monitoring off
+D/InsetsController(31783): hide(ime(), fromIme=true)
+D/ViewRootImplStubImpl(31783): requestedTypes: 8
+D/ViewRootImplStubImpl(31783): onAnimationStart
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.0
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.053548783
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.17767923
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.31852758
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.4514014
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.5666524
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.66206956
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.73883367
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.79944444
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.84669644
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.8832068
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9112388
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9326635
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9489839
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.96138686
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9707956
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.97792345
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.98331934
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.98739994
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9904848
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.99281543
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.99457586
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9959054
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.99690914
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.997667
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9982391
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.99867094
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 1.0
+D/ViewRootImplStubImpl(31783): onAnimationEnd,canceled: false
+D/InsetsController(31783): cancelAnimation of types: 8, animType: 1, host: com.example.knowledge_vault/com.example.knowledge_vault.MainActivity invokeCallback=false reason=android.view.InsetsController.notifyFinished:1792 android.view.InsetsAnimationControlImpl.applyChangeInsets:310 android.view.InsetsController.lambda$new$3:870 android.view.InsetsController.$r8$lambda$meqKUiuVHZJFS86fhQQzBBmdABw:0 android.view.InsetsController$$ExternalSyntheticLambda11.run:0 android.view.Choreographer$CallbackRecord.run:1784 android.view.Choreographer$CallbackRecord.run:1793 android.view.Choreographer.doCallbacks:1277 android.view.Choreographer.doFrame:1150 android.view.Choreographer$FrameDisplayEventReceiver.run:1747
+I/ImeTracker(31783): com.example.knowledge_vault:a8bf1ffb: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+I/ImeTracker(31783): com.google.android.inputmethod.latin:2adf862b: onHidden
+I/HandWritingStubImpl(31783): getCurrentKeyboardType: 1
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138809574, downTime=138809574, phoneEventTime=٢٠:٤٤:٣١.٤٨٦ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138809723, downTime=138809574, phoneEventTime=٢٠:٤٤:٣١.٦٣٥ 
+} moveCount:14
+I/ScrollIdentify(31783): on fling
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138810390, downTime=138810390, phoneEventTime=٢٠:٤٤:٣٢.٣٠٢ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138810440, downTime=138810390, phoneEventTime=٢٠:٤٤:٣٢.٣٥٢ 
+} moveCount:0
+I/HandWritingStubImpl(31783): getCurrentKeyboardType: 1
+I/ImeTracker(31783): com.example.knowledge_vault:fd100985: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser 
+false
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138812657, downTime=138812657, phoneEventTime=٢٠:٤٤:٣٤.٥٦٩ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138813090, downTime=138812657, phoneEventTime=٢٠:٤٤:٣٥.٠٠٢ 
+} moveCount:42
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138814691, downTime=138814691, phoneEventTime=٢٠:٤٤:٣٦.٦٠٣ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138815073, downTime=138814691, phoneEventTime=٢٠:٤٤:٣٦.٩٨٥ 
+} moveCount:42
+I/ScrollIdentify(31783): on fling
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138815657, downTime=138815657, phoneEventTime=٢٠:٤٤:٣٧.٥٧٠ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138815873, downTime=138815657, phoneEventTime=٢٠:٤٤:٣٧.٧٨٦ 
+} moveCount:22
+I/ScrollIdentify(31783): on fling
+
+Performing hot restart...                                               
+Restarted application in 3,849ms.
+W/WindowOnBackDispatcher(31783): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher(31783): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/HandWritingStubImpl(31783): refreshLastKeyboardType: 1
+I/HandWritingStubImpl(31783): getCurrentKeyboardType: 1
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138845474, downTime=138845474, phoneEventTime=٢٠:٤٥:٠٧.٣٨٧ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138846023, downTime=138845474, phoneEventTime=٢٠:٤٥:٠٧.٩٣٥ 
+} moveCount:37
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138847074, downTime=138847074, phoneEventTime=٢٠:٤٥:٠٨.٩٨٦ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138847673, downTime=138847074, phoneEventTime=٢٠:٤٥:٠٩.٥٨٥ 
+} moveCount:65
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138849957, downTime=138849957, phoneEventTime=٢٠:٤٥:١١.٨٦٩ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138850206, downTime=138849957, phoneEventTime=٢٠:٤٥:١٢.١١٨ 
+} moveCount:28
+I/ScrollIdentify(31783): on fling
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138850540, downTime=138850540, phoneEventTime=٢٠:٤٥:١٢.٤٥٣ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138850790, downTime=138850540, phoneEventTime=٢٠:٤٥:١٢.٧٠٢ 
+} moveCount:27
+I/ScrollIdentify(31783): on fling
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138854207, downTime=138854207, phoneEventTime=٢٠:٤٥:١٦.١٢٠ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138854257, downTime=138854207, phoneEventTime=٢٠:٤٥:١٦.١٦٩ 
+} moveCount:0
+W/WindowOnBackDispatcher(31783): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher(31783): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138856757, downTime=138856757, phoneEventTime=٢٠:٤٥:١٨.٦٦٩ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138856807, downTime=138856757, phoneEventTime=٢٠:٤٥:١٨.٧١٩ 
+} moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138857541, downTime=138857541, phoneEventTime=٢٠:٤٥:١٩.٤٥٣ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138857623, downTime=138857541, phoneEventTime=٢٠:٤٥:١٩.٥٣٦ 
+} moveCount:0
+I/HandWritingStubImpl(31783): getCurrentKeyboardType: 1
+I/ImeTracker(31783): com.example.knowledge_vault:4edb227: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InputMethodManager(31783): showSoftInput() view=io.flutter.embedding.android.FlutterView{67c847e VFE...... .F...... 0,0-720,1600 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/AssistStructure(31783): Flattened final assist data: 524 bytes, containing 1 windows, 3 views
+D/InputConnectionAdaptor(31783): The input method toggled cursor monitoring on
+D/InsetsController(31783): show(ime(), fromIme=true)
+D/ViewRootImplStubImpl(31783): requestedTypes: 8
+D/ViewRootImplStubImpl(31783): onAnimationStart
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.0
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.04742475
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.15969548
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.29129356
+W/knowledge_vault(31783): Cleared Reference was only reachable from finalizer (only reported once)
+I/knowledge_vault(31783): NativeAlloc concurrent mark compact GC freed 9273KB AllocSpace bytes, 0(0B) LOS objects, 75% free, 3545KB/13MB, paused 392us,5.349ms total 60.072ms
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.4193399
+W/knowledge_vault(31783): ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~ai2AYZzRU-ngtJZtuRPAfA==/com.google.android.marvin.talkback-2QmOaVY1ohf4EQMKlAIC0A==/base.apk' with 1 weak references
+W/knowledge_vault(31783): ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~ai2AYZzRU-ngtJZtuRPAfA==/com.google.android.marvin.talkback-2QmOaVY1ohf4EQMKlAIC0A==/split_config.arm64_v8a.apk' with 1 weak references
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.5336007
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.6306541
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.71054524
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.77493775
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.826053
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.86618143
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.89742464
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9215967
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9402075
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9544824
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9653986
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9737276
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.98006976
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.98489225
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9885546
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9913332
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9934397
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.99503577
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.99624443
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9971594
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.99785197
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.99837595
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.99877226
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 1.0
+D/ViewRootImplStubImpl(31783): onAnimationEnd,canceled: false
+D/InsetsController(31783): cancelAnimation of types: 8, animType: 0, host: com.example.knowledge_vault/com.example.knowledge_vault.MainActivity invokeCallback=false reason=android.view.InsetsController.notifyFinished:1792 android.view.InsetsAnimationControlImpl.applyChangeInsets:310 android.view.InsetsController.lambda$new$3:870 android.view.InsetsController.$r8$lambda$meqKUiuVHZJFS86fhQQzBBmdABw:0 android.view.InsetsController$$ExternalSyntheticLambda11.run:0 android.view.Choreographer$CallbackRecord.run:1784 android.view.Choreographer$CallbackRecord.run:1793 android.view.Choreographer.doCallbacks:1277 android.view.Choreographer.doFrame:1150 android.view.Choreographer$FrameDisplayEventReceiver.run:1747
+I/ImeTracker(31783): com.example.knowledge_vault:4edb227: onShown
+D/InputConnectionAdaptor(31783): The input method toggled cursor monitoring off
+D/InputConnectionAdaptor(31783): The input method toggled cursor monitoring on
+I/MIUIInput(31783): [KeyEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x48, repeatCount=0, eventTime=138863006000000, downTime=138863006000000, deviceId=-1, source=0x101, displayId=0 }, phoneEventTime=٢٠:٤٥:٢٤.٩١٩
+I/MIUIInput(31783): [KeyEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x48, repeatCount=0, eventTime=138863013000000, downTime=138863006000000, deviceId=-1, source=0x101, displayId=0 }, phoneEventTime=٢٠:٤٥:٢٤.٩٢٥
+D/InsetsController(31783): hide(ime(), fromIme=true)
+D/InputConnectionAdaptor(31783): The input method toggled cursor monitoring off
+D/ViewRootImplStubImpl(31783): requestedTypes: 8
+D/ViewRootImplStubImpl(31783): onAnimationStart
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.0
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.053557318
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.17770417
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.31856304
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.45144176
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.56669325
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.66210514
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.7388622
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.79946643
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.84671175
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.88321686
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.91124517
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.93266785
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.94898707
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9613886
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9707959
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9779224
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9833164
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9873963
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9904811
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.99281293
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.99457425
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.99590445
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.99690866
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138863456, downTime=138863456, phoneEventTime=٢٠:٤٥:٢٥.٣٦٩ } moveCount:0
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9976668
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.998239
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9986709
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 1.0
+D/ViewRootImplStubImpl(31783): onAnimationEnd,canceled: false
+D/InsetsController(31783): cancelAnimation of types: 8, animType: 1, host: com.example.knowledge_vault/com.example.knowledge_vault.MainActivity invokeCallback=false reason=android.view.InsetsController.notifyFinished:1792 android.view.InsetsAnimationControlImpl.applyChangeInsets:310 android.view.InsetsController.lambda$new$3:870 android.view.InsetsController.$r8$lambda$meqKUiuVHZJFS86fhQQzBBmdABw:0 android.view.InsetsController$$ExternalSyntheticLambda11.run:0 android.view.Choreographer$CallbackRecord.run:1784 android.view.Choreographer$CallbackRecord.run:1793 android.view.Choreographer.doCallbacks:1277 android.view.Choreographer.doFrame:1150 android.view.Choreographer$FrameDisplayEventReceiver.run:1747
+I/ImeTracker(31783): com.example.knowledge_vault:a4355853: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+I/ImeTracker(31783): com.google.android.inputmethod.latin:c58f0d60: onHidden
+I/HandWritingStubImpl(31783): getCurrentKeyboardType: 1
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138863656, downTime=138863456, phoneEventTime=٢٠:٤٥:٢٥.٥٦٨ 
+} moveCount:15
+I/ScrollIdentify(31783): on fling
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138864240, downTime=138864240, phoneEventTime=٢٠:٤٥:٢٦.١٥٣ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138864273, downTime=138864240, phoneEventTime=٢٠:٤٥:٢٦.١٨٦ 
+} moveCount:0
+I/HandWritingStubImpl(31783): getCurrentKeyboardType: 1
+I/ImeTracker(31783): com.example.knowledge_vault:2dfc01c8: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser 
+false
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138866907, downTime=138866907, phoneEventTime=٢٠:٤٥:٢٨.٨٢٠ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138867290, downTime=138866907, phoneEventTime=٢٠:٤٥:٢٩.٢٠٢ 
+} moveCount:40
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138868073, downTime=138868073, phoneEventTime=٢٠:٤٥:٢٩.٩٨٥ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138868490, downTime=138868073, phoneEventTime=٢٠:٤٥:٣٠.٤٠٢ 
+} moveCount:43
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138873841, downTime=138873841, phoneEventTime=٢٠:٤٥:٣٥.٧٥٤ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138873848, downTime=138873841, phoneEventTime=٢٠:٤٥:٣٥.٧٦١ 
+} moveCount:0
+W/WindowOnBackDispatcher(31783): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher(31783): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138879273, downTime=138879273, phoneEventTime=٢٠:٤٥:٤١.١٨٥ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138879290, downTime=138879273, phoneEventTime=٢٠:٤٥:٤١.٢٠٢ 
+} moveCount:0
+I/MIUIInput(31783): [KeyEvent] ViewRootImpl windowName 'sendBackKeyEvent-com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x48, repeatCount=0, eventTime=138912877000000, downTime=138912877000000, deviceId=-1, source=0x101, displayId=-1 }, phoneEventTime=٢٠:٤٦:١٤.٧٨٩
+I/MIUIInput(31783): [KeyEvent] ViewRootImpl windowName 'sendBackKeyEvent-com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x48, repeatCount=0, eventTime=138912879000000, downTime=138912879000000, deviceId=-1, source=0x101, displayId=-1 }, phoneEventTime=٢٠:٤٦:١٤.٧٩١
+V/VRI[MainActivity](31783): [ANR Warning]Input routeing takes more than 6000ms since ٢٠٢٥-١٢-٢٧ ٢٠:٤٥:٢٤.٩٣٩, this = com.mediatek.view.impl.ViewDebugManagerImpl@196c123
+V/VRI[MainActivity](31783): Input event delivered to android.view.ViewRootImpl$ViewPreImeInputStage@9586a8a at ٢٠٢٥-١٢-٢٧ 
+٢٠:٤٦:١٤.٧٩٢
+V/VRI[MainActivity](31783): Input event delivered to android.view.ViewRootImpl$SyntheticInputStage@2033e00 at ٢٠٢٥-١٢-٢٧ ٢٠:٤٦:١٤.٨٦١
+V/VRI[MainActivity](31783): Input event delivered to android.view.ViewRootImpl$NativePreImeInputStage@fe05cf5 at ٢٠٢٥-١٢-٢٧ ٢٠:٤٦:١٤.٧٩٢
+V/VRI[MainActivity](31783): Input event delivered to android.view.ViewRootImpl$NativePostImeInputStage@c072732 at ٢٠٢٥-١٢-٢٧ ٢٠:٤٦:١٤.٧٩٣
+V/VRI[MainActivity](31783): Input event delivered to android.view.ViewRootImpl$EarlyPostImeInputStage@b67033d at ٢٠٢٥-١٢-٢٧ ٢٠:٤٦:١٤.٧٩٣
+V/VRI[MainActivity](31783): Input event delivered to android.view.ViewRootImpl$ViewPostImeInputStage@fa91c83 at ٢٠٢٥-١٢-٢٧ ٢٠:٤٦:١٤.٧٩٣
+V/VRI[MainActivity](31783): Input event delivered to android.view.ViewRootImpl$ImeInputStage@bd798fb at ٢٠٢٥-١٢-٢٧ ٢٠:٤٦:١٤.٧٩٢
+W/MIUIInput(31783): Back key is intercepted by the app
+V/VRI[MainActivity](31783): [ANR Warning]Input routeing takes more than 6000ms since ٢٠٢٥-١٢-٢٧ ٢٠:٤٥:٢٤.٩٣٩, this = com.mediatek.view.impl.ViewDebugManagerImpl@196c123
+V/VRI[MainActivity](31783): Input event delivered to android.view.ViewRootImpl$SyntheticInputStage@2033e00 at ٢٠٢٥-١٢-٢٧ ٢٠:٤٦:١٤.٨٦٦
+V/VRI[MainActivity](31783): Input event delivered to android.view.ViewRootImpl$NativePostImeInputStage@c072732 at ٢٠٢٥-١٢-٢٧ ٢٠:٤٦:١٤.٨٦٢
+V/VRI[MainActivity](31783): Input event delivered to android.view.ViewRootImpl$EarlyPostImeInputStage@b67033d at ٢٠٢٥-١٢-٢٧ ٢٠:٤٦:١٤.٨٦٢
+V/VRI[MainActivity](31783): Input event delivered to android.view.ViewRootImpl$ViewPostImeInputStage@fa91c83 at ٢٠٢٥-١٢-٢٧ ٢٠:٤٦:١٤.٨٦٢
+W/MIUIInput(31783): Back key is intercepted by the app
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138913689, downTime=138913689, phoneEventTime=٢٠:٤٦:١٥.٦٠٢ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138913889, downTime=138913689, phoneEventTime=٢٠:٤٦:١٥.٨٠١ 
+} moveCount:18
+I/ScrollIdentify(31783): on fling
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=138914289, downTime=138914289, phoneEventTime=٢٠:٤٦:١٦.٢٠١ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=138914606, downTime=138914289, phoneEventTime=٢٠:٤٦:١٦.٥١٩ 
+} moveCount:32
+I/ScrollIdentify(31783): on fling
+
+Performing hot restart...                                               
+Restarted application in 3,887ms.
+W/WindowOnBackDispatcher(31783): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher(31783): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139008472, downTime=139008472, phoneEventTime=٢٠:٤٧:٥٠.٣٨٤ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139008771, downTime=139008472, phoneEventTime=٢٠:٤٧:٥٠.٦٨٣ 
+} moveCount:10
+I/ScrollIdentify(31783): on fling
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139014789, downTime=139014789, phoneEventTime=٢٠:٤٧:٥٦.٧٠٢ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139014855, downTime=139014789, phoneEventTime=٢٠:٤٧:٥٦.٧٦٨ 
+} moveCount:0
+W/WindowOnBackDispatcher(31783): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher(31783): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139016205, downTime=139016205, phoneEventTime=٢٠:٤٧:٥٨.١١٧ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139016288, downTime=139016205, phoneEventTime=٢٠:٤٧:٥٨.٢٠١ 
+} moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139036005, downTime=139036005, phoneEventTime=٢٠:٤٨:١٧.٩١٨ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139036022, downTime=139036005, phoneEventTime=٢٠:٤٨:١٧.٩٣٥ 
+} moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139050244, downTime=139050244, phoneEventTime=٢٠:٤٨:٣٢.١٥٧ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139050277, downTime=139050244, phoneEventTime=٢٠:٤٨:٣٢.١٨٩ 
+} moveCount:0
+W/WindowOnBackDispatcher(31783): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher(31783): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139053427, downTime=139053427, phoneEventTime=٢٠:٤٨:٣٥.٣٣٩ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139054776, downTime=139053427, phoneEventTime=٢٠:٤٨:٣٦.٦٨٨ 
+} moveCount:50
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139056361, downTime=139056361, phoneEventTime=٢٠:٤٨:٣٨.٢٧٣ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139056527, downTime=139056361, phoneEventTime=٢٠:٤٨:٣٨.٤٤٠ 
+} moveCount:16
+I/ScrollIdentify(31783): on fling
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139056810, downTime=139056810, phoneEventTime=٢٠:٤٨:٣٨.٧٢٣ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139056927, downTime=139056810, phoneEventTime=٢٠:٤٨:٣٨.٨٤٠ 
+} moveCount:12
+I/ScrollIdentify(31783): on fling
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139057960, downTime=139057960, phoneEventTime=٢٠:٤٨:٣٩.٨٧٣ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139058110, downTime=139057960, phoneEventTime=٢٠:٤٨:٤٠.٠٢٢ 
+} moveCount:14
+I/ScrollIdentify(31783): on fling
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139058927, downTime=139058927, phoneEventTime=٢٠:٤٨:٤٠.٨٤٠ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139059093, downTime=139058927, phoneEventTime=٢٠:٤٨:٤١.٠٠٦ 
+} moveCount:14
+I/ScrollIdentify(31783): on fling
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139059443, downTime=139059443, phoneEventTime=٢٠:٤٨:٤١.٣٥٥ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139059793, downTime=139059443, phoneEventTime=٢٠:٤٨:٤١.٧٠٥ 
+} moveCount:33
+I/ScrollIdentify(31783): on fling
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139060360, downTime=139060360, phoneEventTime=٢٠:٤٨:٤٢.٢٧٢ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139060510, downTime=139060360, phoneEventTime=٢٠:٤٨:٤٢.٤٢٣ 
+} moveCount:14
+I/ScrollIdentify(31783): on fling
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139064666, downTime=139064666, phoneEventTime=٢٠:٤٨:٤٦.٥٧٨ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139064799, downTime=139064666, phoneEventTime=٢٠:٤٨:٤٦.٧١١ 
+} moveCount:12
+I/ScrollIdentify(31783): on fling
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139068149, downTime=139068149, phoneEventTime=٢٠:٤٨:٥٠.٠٦١ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139068182, downTime=139068149, phoneEventTime=٢٠:٤٨:٥٠.٠٩٤ 
+} moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139071799, downTime=139071799, phoneEventTime=٢٠:٤٨:٥٣.٧١١ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139071815, downTime=139071799, phoneEventTime=٢٠:٤٨:٥٣.٧٢٨ 
+} moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139076343, downTime=139076343, phoneEventTime=٢٠:٤٨:٥٨.٢٥٥ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139076560, downTime=139076343, phoneEventTime=٢٠:٤٨:٥٨.٤٧٣ 
+} moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139077060, downTime=139077060, phoneEventTime=٢٠:٤٨:٥٨.٩٧٣ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139077126, downTime=139077060, phoneEventTime=٢٠:٤٨:٥٩.٠٣٨ 
+} moveCount:0
+W/WindowOnBackDispatcher(31783): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher(31783): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+D/VRI[MainActivity](31783): visibilityChanged oldVisibility=true newVisibility=false
+D/BLASTBufferQueue(31783): [SurfaceView[com.example.knowledge_vault/com.example.knowledge_vault.MainActivity]#15](f:0,a:2) destructor()
+D/BufferQueueConsumer(31783): [SurfaceView[com.example.knowledge_vault/com.example.knowledge_vault.MainActivity]#15(BLAST 
+Consumer)15](id:7c270000000f,api:0,p:-1,c:31783) disconnect
+D/BLASTBufferQueue(31783): [VRI[MainActivity]#14](f:0,a:2) destructor()
+D/BufferQueueConsumer(31783): [VRI[MainActivity]#14(BLAST Consumer)14](id:7c270000000e,api:0,p:-1,c:31783) disconnect     
+D/ActivityThread(31783): Fail to check app heapsize due to java.lang.NoSuchMethodException: dalvik.system.VMRuntime.getBlockingGcCountForAlloc []
+D/AppScoutStateMachine(31783): 31783-ScoutStateMachinecreated
+D/SecurityManager(31783): checkAccessControl flag1
+D/BufferQueueConsumer(31783): [](id:7c2700000010,api:0,p:-1,c:31783) connect: controlledByApp=false
+D/BLASTBufferQueue(31783): [VRI[MainActivity]#16](f:0,a:0) constructor()
+D/BLASTBufferQueue(31783): [VRI[MainActivity]#16](f:0,a:0) update width=720 height=1600 format=-3 mTransformHint=0        
+D/BufferQueueConsumer(31783): [](id:7c2700000011,api:0,p:-1,c:31783) connect: controlledByApp=false
+D/BLASTBufferQueue(31783): [SurfaceView[com.example.knowledge_vault/com.example.knowledge_vault.MainActivity]#17](f:0,a:0) constructor()
+D/BLASTBufferQueue(31783): [SurfaceView[com.example.knowledge_vault/com.example.knowledge_vault.MainActivity]#17](f:0,a:0) update width=720 height=1600 format=4 mTransformHint=0
+E/knowledge_vault(31783): checkIfsupportxIntfps do not binder to joyose
+D/VRI[MainActivity](31783): vri.reportNextDraw android.view.ViewRootImpl.performTraversals:4962 android.view.ViewRootImpl.doTraversal:3561 android.view.ViewRootImpl$TraversalRunnable.run:11731 android.view.Choreographer$CallbackRecord.run:1784 
+android.view.Choreographer$CallbackRecord.run:1793
+D/SurfaceView(31783): UPDATE Surface(name=SurfaceView[com.example.knowledge_vault/com.example.knowledge_vault.MainActivity]#9044)/@0xe1e70a1, mIsProjectionMode = false
+D/VRI[MainActivity](31783): Setup new sync=wmsSync-VRI[MainActivity]#33
+D/BLASTBufferQueue(31783): [VRI[MainActivity]#16](f:0,a:1) acquireNextBufferLocked size=720x1600 mFrameNumber=1 applyTransaction=true mTimestamp=139087984518520(auto) mPendingTransactions.size=0 graphicBufferId=136506945568946 transform=0      
+D/VRI[MainActivity](31783): vri.reportNextDraw android.view.ViewRootImpl.handleResized:2771 android.view.ViewRootImpl.-$$Nest$mhandleResized:0 android.view.ViewRootImpl$W.resized:12882 android.app.servertransaction.WindowStateResizeItem.execute:64 android.app.servertransaction.WindowStateTransactionItem.execute:59
+D/BLASTBufferQueue(31783): [SurfaceView[com.example.knowledge_vault/com.example.knowledge_vault.MainActivity]#17](f:0,a:1) acquireNextBufferLocked size=720x1600 mFrameNumber=1 applyTransaction=true mTimestamp=139088034535750(auto) mPendingTransactions.size=0 graphicBufferId=136506945568940 transform=0
+D/VRI[MainActivity](31783): Setup new sync=wmsSync-VRI[MainActivity]#35
+D/VRI[MainActivity](31783): vri.reportDrawFinished
+D/VRI[MainActivity](31783): vri.reportDrawFinished
+I/HandWritingStubImpl(31783): refreshLastKeyboardType: 1
+I/HandWritingStubImpl(31783): getCurrentKeyboardType: 1
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139090373, downTime=139090373, phoneEventTime=٢٠:٤٩:١٢.٢٨٥ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139090457, downTime=139090373, phoneEventTime=٢٠:٤٩:١٢.٣٧٠ 
+} moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139094540, downTime=139094540, phoneEventTime=٢٠:٤٩:١٦.٤٥٣ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139094606, downTime=139094540, phoneEventTime=٢٠:٤٩:١٦.٥١٩ 
+} moveCount:2
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139095323, downTime=139095323, phoneEventTime=٢٠:٤٩:١٧.٢٣٦ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139095373, downTime=139095323, phoneEventTime=٢٠:٤٩:١٧.٢٨٥ 
+} moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139097957, downTime=139097957, phoneEventTime=٢٠:٤٩:١٩.٨٦٩ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139097989, downTime=139097957, phoneEventTime=٢٠:٤٩:١٩.٩٠٢ 
+} moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139106501, downTime=139106501, phoneEventTime=٢٠:٤٩:٢٨.٤١٣ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139106651, downTime=139106501, phoneEventTime=٢٠:٤٩:٢٨.٥٦٣ 
+} moveCount:13
+I/ScrollIdentify(31783): on fling
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139107751, downTime=139107751, phoneEventTime=٢٠:٤٩:٢٩.٦٦٤ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139107834, downTime=139107751, phoneEventTime=٢٠:٤٩:٢٩.٧٤٧ 
+} moveCount:0
+W/WindowOnBackDispatcher(31783): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher(31783): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139119537, downTime=139119537, phoneEventTime=٢٠:٤٩:٤١.٤٤٩ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139119692, downTime=139119537, phoneEventTime=٢٠:٤٩:٤١.٦٠٤ 
+} moveCount:18
+I/ScrollIdentify(31783): on fling
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139124859, downTime=139124859, phoneEventTime=٢٠:٤٩:٤٦.٧٧١ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139125006, downTime=139124859, phoneEventTime=٢٠:٤٩:٤٦.٩١٩ 
+} moveCount:14
+I/ScrollIdentify(31783): on fling
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139125573, downTime=139125573, phoneEventTime=٢٠:٤٩:٤٧.٤٨٥ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139125689, downTime=139125573, phoneEventTime=٢٠:٤٩:٤٧.٦٠٢ 
+} moveCount:12
+I/ScrollIdentify(31783): on fling
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139126706, downTime=139126706, phoneEventTime=٢٠:٤٩:٤٨.٦١٨ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139126756, downTime=139126706, phoneEventTime=٢٠:٤٩:٤٨.٦٦٩ 
+} moveCount:0
+D/VRI[MainActivity](31783): visibilityChanged oldVisibility=true newVisibility=false
+D/BLASTBufferQueue(31783): [SurfaceView[com.example.knowledge_vault/com.example.knowledge_vault.MainActivity]#17](f:0,a:1) destructor()
+D/BufferQueueConsumer(31783): [SurfaceView[com.example.knowledge_vault/com.example.knowledge_vault.MainActivity]#17(BLAST 
+Consumer)17](id:7c2700000011,api:0,p:-1,c:31783) disconnect
+D/BLASTBufferQueue(31783): [VRI[MainActivity]#16](f:0,a:1) destructor()
+D/BufferQueueConsumer(31783): [VRI[MainActivity]#16(BLAST Consumer)16](id:7c2700000010,api:0,p:-1,c:31783) disconnect     
+D/ActivityThread(31783): Fail to check app heapsize due to java.lang.NoSuchMethodException: dalvik.system.VMRuntime.getBlockingGcCountForAlloc []
+D/AppScoutStateMachine(31783): 31783-ScoutStateMachinecreated
+D/SecurityManager(31783): checkAccessControl flag1
+D/BufferQueueConsumer(31783): [](id:7c2700000012,api:0,p:-1,c:31783) connect: controlledByApp=false
+D/BLASTBufferQueue(31783): [VRI[MainActivity]#18](f:0,a:0) constructor()
+D/BLASTBufferQueue(31783): [VRI[MainActivity]#18](f:0,a:0) update width=720 height=1600 format=-3 mTransformHint=0        
+D/BufferQueueConsumer(31783): [](id:7c2700000013,api:0,p:-1,c:31783) connect: controlledByApp=false
+D/BLASTBufferQueue(31783): [SurfaceView[com.example.knowledge_vault/com.example.knowledge_vault.MainActivity]#19](f:0,a:0) constructor()
+D/BLASTBufferQueue(31783): [SurfaceView[com.example.knowledge_vault/com.example.knowledge_vault.MainActivity]#19](f:0,a:0) update width=720 height=1600 format=4 mTransformHint=0
+E/knowledge_vault(31783): checkIfsupportxIntfps do not binder to joyose
+D/VRI[MainActivity](31783): vri.reportNextDraw android.view.ViewRootImpl.performTraversals:4962 android.view.ViewRootImpl.doTraversal:3561 android.view.ViewRootImpl$TraversalRunnable.run:11731 android.view.Choreographer$CallbackRecord.run:1784 
+android.view.Choreographer$CallbackRecord.run:1793
+D/SurfaceView(31783): UPDATE Surface(name=SurfaceView[com.example.knowledge_vault/com.example.knowledge_vault.MainActivity]#9079)/@0x186ba50, mIsProjectionMode = false
+D/VRI[MainActivity](31783): Setup new sync=wmsSync-VRI[MainActivity]#38
+D/BLASTBufferQueue(31783): [VRI[MainActivity]#18](f:0,a:1) acquireNextBufferLocked size=720x1600 mFrameNumber=1 applyTransaction=true mTimestamp=139132158557907(auto) mPendingTransactions.size=0 graphicBufferId=136506945568964 transform=0      
+D/BLASTBufferQueue(31783): [SurfaceView[com.example.knowledge_vault/com.example.knowledge_vault.MainActivity]#19](f:0,a:1) acquireNextBufferLocked size=720x1600 mFrameNumber=1 applyTransaction=true mTimestamp=139132186095753(auto) mPendingTransactions.size=0 graphicBufferId=136506945568958 transform=0
+D/VRI[MainActivity](31783): vri.reportDrawFinished
+I/HandWritingStubImpl(31783): refreshLastKeyboardType: 1
+I/HandWritingStubImpl(31783): getCurrentKeyboardType: 1
+I/HandWritingStubImpl(31783): refreshLastKeyboardType: 1
+I/HandWritingStubImpl(31783): getCurrentKeyboardType: 1
+
+Performing hot reload...                                                
+Reloaded 0 libraries in 738ms (compile: 37 ms, reload: 0 ms, reassemble: 244 ms).
+
+
+Performing hot reload...                                                
+Reloaded 0 libraries in 681ms (compile: 32 ms, reload: 0 ms, reassemble: 162 ms).
+
+Performing hot restart...                                               
+Restarted application in 3,781ms.
+W/WindowOnBackDispatcher(31783): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher(31783): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139189856, downTime=139189856, phoneEventTime=٢٠:٥٠:٥١.٧٦٨ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139189905, downTime=139189856, phoneEventTime=٢٠:٥٠:٥١.٨١٧ 
+} moveCount:0
+W/WindowOnBackDispatcher(31783): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher(31783): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139193788, downTime=139193788, phoneEventTime=٢٠:٥٠:٥٥.٧٠١ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139193805, downTime=139193788, phoneEventTime=٢٠:٥٠:٥٥.٧١٧ 
+} moveCount:0
+I/ImeTracker(31783): com.example.knowledge_vault:888f09c4: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser 
+false
+I/HandWritingStubImpl(31783): refreshLastKeyboardType: 1
+I/HandWritingStubImpl(31783): getCurrentKeyboardType: 1
+D/InputMethodManager(31783): showSoftInput() view=io.flutter.embedding.android.FlutterView{67c847e VFE...... .F....ID 0,0-720,1600 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/AssistStructure(31783): Flattened final assist data: 436 bytes, containing 1 windows, 3 views
+D/InputConnectionAdaptor(31783): The input method toggled cursor monitoring on
+D/InsetsController(31783): show(ime(), fromIme=true)
+D/ViewRootImplStubImpl(31783): requestedTypes: 8
+D/ViewRootImplStubImpl(31783): onAnimationStart
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.0
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.04742561
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.15970175
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.29130787
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.4193654
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.53363585
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.63069445
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.7105889
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.77498513
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.8260979
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.8662215
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.89745796
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.92162114
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.94022524
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9544941
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9654054
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9737302
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.98007
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9848908
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9885532
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.991332
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.99343866
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9950351
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9962441
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9971593
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.99785185
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9983758
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.998772
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 1.0
+D/ViewRootImplStubImpl(31783): onAnimationEnd,canceled: false
+D/InsetsController(31783): cancelAnimation of types: 8, animType: 0, host: com.example.knowledge_vault/com.example.knowledge_vault.MainActivity invokeCallback=false reason=android.view.InsetsController.notifyFinished:1792 android.view.InsetsAnimationControlImpl.applyChangeInsets:310 android.view.InsetsController.lambda$new$3:870 android.view.InsetsController.$r8$lambda$meqKUiuVHZJFS86fhQQzBBmdABw:0 android.view.InsetsController$$ExternalSyntheticLambda11.run:0 android.view.Choreographer$CallbackRecord.run:1784 android.view.Choreographer$CallbackRecord.run:1793 android.view.Choreographer.doCallbacks:1277 android.view.Choreographer.doFrame:1150 android.view.Choreographer$FrameDisplayEventReceiver.run:1747
+I/ImeTracker(31783): com.example.knowledge_vault:888f09c4: onShown
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139200939, downTime=139200939, phoneEventTime=٢٠:٥١:٠٢.٨٥٢ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139201005, downTime=139200939, phoneEventTime=٢٠:٥١:٠٢.٩١٧ 
+} moveCount:0
+I/ImeTracker(31783): com.example.knowledge_vault:fce4450d: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser 
+false
+D/InputConnectionAdaptor(31783): The input method toggled cursor monitoring off
+D/InsetsController(31783): hide(ime(), fromIme=true)
+D/ViewRootImplStubImpl(31783): requestedTypes: 8
+D/ViewRootImplStubImpl(31783): onAnimationStart
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.0
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.053543568
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.17766382
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.31850237
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.45137784
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.5666337
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.66205496
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.7388224
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.7994346
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.8466866
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.8831977
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.91123164
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9326612
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9489854
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9613904
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9708005
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.97792894
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9833237
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.98740363
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9904875
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9928173
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.99457705
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.99590594
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9969094
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.99766695
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9982389
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 0.9986707
+D/ViewRootImplStubImpl(31783): onAnimationUpdate, value: 1.0
+D/ViewRootImplStubImpl(31783): onAnimationEnd,canceled: false
+D/InsetsController(31783): cancelAnimation of types: 8, animType: 1, host: com.example.knowledge_vault/com.example.knowledge_vault.MainActivity invokeCallback=false reason=android.view.InsetsController.notifyFinished:1792 android.view.InsetsAnimationControlImpl.applyChangeInsets:310 android.view.InsetsController.lambda$new$3:870 android.view.InsetsController.$r8$lambda$meqKUiuVHZJFS86fhQQzBBmdABw:0 android.view.InsetsController$$ExternalSyntheticLambda11.run:0 android.view.Choreographer$CallbackRecord.run:1784 android.view.Choreographer$CallbackRecord.run:1793 android.view.Choreographer.doCallbacks:1277 android.view.Choreographer.doFrame:1150 android.view.Choreographer$FrameDisplayEventReceiver.run:1747
+I/ImeTracker(31783): com.example.knowledge_vault:1f69f849: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+I/ImeTracker(31783): com.example.knowledge_vault:fce4450d: onHidden
+I/HandWritingStubImpl(31783): getCurrentKeyboardType: 1
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139202339, downTime=139202339, phoneEventTime=٢٠:٥١:٠٤.٢٥٢ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139202388, downTime=139202339, phoneEventTime=٢٠:٥١:٠٤.٣٠٠ 
+} moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139203406, downTime=139203406, phoneEventTime=٢٠:٥١:٠٥.٣١٨ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139203455, downTime=139203406, phoneEventTime=٢٠:٥١:٠٥.٣٦٨ 
+} moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139205172, downTime=139205172, phoneEventTime=٢٠:٥١:٠٧.٠٨٤ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139205205, downTime=139205172, phoneEventTime=٢٠:٥١:٠٧.١١٨ 
+} moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139210694, downTime=139210694, phoneEventTime=٢٠:٥١:١٢.٦٠٦ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139210761, downTime=139210694, phoneEventTime=٢٠:٥١:١٢.٦٧٤ 
+} moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139236427, downTime=139236427, phoneEventTime=٢٠:٥١:٣٨.٣٤٠ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139236460, downTime=139236427, phoneEventTime=٢٠:٥١:٣٨.٣٧٣ 
+} moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139239711, downTime=139239711, phoneEventTime=٢٠:٥١:٤١.٦٢٣ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139239760, downTime=139239711, phoneEventTime=٢٠:٥١:٤١.٦٧٢ 
+} moveCount:0
+W/WindowOnBackDispatcher(31783): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher(31783): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=139245178, downTime=139245178, phoneEventTime=٢٠:٥١:٤٧.٠٩٠ } moveCount:0
+I/MIUIInput(31783): [MotionEvent] ViewRootImpl windowName 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=139245244, downTime=139245178, phoneEventTime=٢٠:٥١:٤٧.١٥٦ 
+} moveCount:0
+Name 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, 
+eventTime=139247960, downTime=139247928, phoneEventTime=٢٠:٥١:٤٩.٨٧٢ } moveCount:0
+D/VRI[MainActivity](31783): visibilityChanged oldVisibility=true newVisibility=false
+D/BLASTBufferQueue(31783): [SurfaceView[com.example.knowledge_vault/com.example.knowledge_vault.MainActivity]#19](f:0,a:1) destructor()
+D/BufferQueueConsumer(31783): [SurfaceView[com.example.knowledge_vault/com.example.knowledge_vault.MainActivity]#19(BLAST 
+Consumer)19](id:7c2700000013,api:0,p:-1,c:31783) disconnect
+D/BLASTBufferQueue(31783): [VRI[MainActivity]#18](f:0,a:2) destructor()
+D/BufferQueueConsumer(31783): [VRI[MainActivity]#18(BLAST Consumer)18](id:7c2700000012,api:0,p:-1,c:31783) disconnect     
+D/ActivityThread(31783): Fail to check app heapsize due to java.lang.NoSuchMethodException: dalvik.system.VMRuntime.getBlockingGcCountForAlloc []
+Name 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, 
+eventTime=139247960, downTime=139247928, phoneEventTime=٢٠:٥١:٤٩.٨٧٢ } moveCount:0
+D/VRI[MainActivity](31783): visibilityChanged oldVisibility=true newVisibility=false
+D/BLASTBufferQueue(31783): [SurfaceView[com.example.knowledge_vault/com.example.knowledge_vault.MainActivity]#19](f:0,a:1) destructor()
+D/BufferQueueConsumer(31783): [SurfaceView[com.example.knowledge_vault/com.example.knowledge_vault.MainActivity]#19(BLAST 
+Consumer)19](id:7c2700000013,api:0,p:-1,c:31783) disconnect
+D/BLASTBufferQueue(31783): [VRI[MainActivity]#18](f:0,a:2) destructor()
+D/BufferQueueConsumer(31783): [VRI[MainActivity]#18(BLAST Consumer)18](id:7c2700000012,api:0,p:-1,c:31783) disconnect     
+D/ActivityThread(31783): Fail to check app heapsize due to java.lang.NoSuchMethodException: dalvik.system.VMRuntime.getBlockingGcCountForAlloc []
+Lost connection to device.
+PS D:\Projects\knowledge_vault>
+
+
+
+
+
+
+
+Name 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, 
+eventTime=139247960, downTime=139247928, phoneEventTime=٢٠:٥١:٤٩.٨٧٢ } moveCount:0
+D/VRI[MainActivity](31783): visibilityChanged oldVisibility=true newVisibility=false
+D/BLASTBufferQueue(31783): [SurfaceView[com.example.knowledge_vault/com.example.knowledge_vault.MainActivity]#19](f:0,a:1) destructor()
+D/BufferQueueConsumer(31783): [SurfaceView[com.example.knowledge_vault/com.example.knowledge_vault.MainActivity]#19(BLAST 
+Consumer)19](id:7c2700000013,api:0,p:-1,c:31783) disconnect
+D/BLASTBufferQueue(31783): [VRI[MainActivity]#18](f:0,a:2) destructor()
+D/BufferQueueConsumer(31783): [VRI[MainActivity]#18(BLAST Consumer)18](id:7c2700000012,api:0,p:-1,c:31783) disconnect     
+D/ActivityThread(31783): Fail to check app heapsize due to java.lang.NoSuchMethodException: dalvik.system.VMRuntime.getBlockingGcCountForAlloc []
+Lost connection to device.
+PS D:\Projects\knowledge_vault>
+
+
+
+Name 'com.example.knowledge_vault/com.example.knowledge_vault.MainActivity', { action=ACTION_UP, id[0]=0, pointerCount=1, 
+eventTime=139247960, downTime=139247928, phoneEventTime=٢٠:٥١:٤٩.٨٧٢ } moveCount:0
+D/VRI[MainActivity](31783): visibilityChanged oldVisibility=true newVisibility=false
+D/BLASTBufferQueue(31783): [SurfaceView[com.example.knowledge_vault/com.example.knowledge_vault.MainActivity]#19](f:0,a:1) destructor()
+D/BufferQueueConsumer(31783): [SurfaceView[com.example.knowledge_vault/com.example.knowledge_vault.MainActivity]#19(BLAST 
+Consumer)19](id:7c2700000013,api:0,p:-1,c:31783) disconnect
+D/BLASTBufferQueue(31783): [VRI[MainActivity]#18](f:0,a:2) destructor()
+D/BufferQueueConsumer(31783): [VRI[MainActivity]#18(BLAST Consumer)18](id:7c2700000012,api:0,p:-1,c:31783) disconnect     
+D/ActivityThread(31783): Fail to check app heapsize due to java.lang.NoSuchMethodException: dalvik.system.VMRuntime.getBlockingGcCountForAlloc []
+Lost connection to device.
+D/VRI[MainActivity](31783): visibilityChanged oldVisibility=true newVisibility=false
+D/BLASTBufferQueue(31783): [SurfaceView[com.example.knowledge_vault/com.example.knowledge_vault.MainActivity]#19](f:0,a:1) destructor()
+D/BufferQueueConsumer(31783): [SurfaceView[com.example.knowledge_vault/com.example.knowledge_vault.MainActivity]#19(BLAST 
+Consumer)19](id:7c2700000013,api:0,p:-1,c:31783) disconnect
+D/BLASTBufferQueue(31783): [VRI[MainActivity]#18](f:0,a:2) destructor()
+D/BufferQueueConsumer(31783): [VRI[MainActivity]#18(BLAST Consumer)18](id:7c2700000012,api:0,p:-1,c:31783) disconnect     
+D/ActivityThread(31783): Fail to check app heapsize due to java.lang.NoSuchMethodException: dalvik.system.VMRuntime.getBlockingGcCountForAlloc []
+D/BufferQueueConsumer(31783): [SurfaceView[com.example.knowledge_vault/com.example.knowledge_vault.MainActivity]#19(BLAST 
+Consumer)19](id:7c2700000013,api:0,p:-1,c:31783) disconnect
+D/BLASTBufferQueue(31783): [VRI[MainActivity]#18](f:0,a:2) destructor()
+D/BufferQueueConsumer(31783): [VRI[MainActivity]#18(BLAST Consumer)18](id:7c2700000012,api:0,p:-1,c:31783) disconnect     
+D/ActivityThread(31783): Fail to check app heapsize due to java.lang.NoSuchMethodException: dalvik.system.VMRuntime.getBlockingGcCountForAlloc []
+D/ActivityThread(31783): Fail to check app heapsize due to java.lang.NoSuchMethodException: dalvik.system.VMRuntime.getBlockingGcCountForAlloc []
+Lost connection to device.
+PS D:\Projects\knowledge_vault> /
