@@ -29,6 +29,7 @@ class AppLocalizations {
 
   // Categories
   String get categories => languageCode == 'ar' ? 'التصنيفات' : 'Categories';
+  String get category => languageCode == 'ar' ? 'التصنيف' : 'Category';
   String get all => languageCode == 'ar' ? 'الكل' : 'All';
   String get addCategory => languageCode == 'ar' ? 'إضافة تصنيف' : 'Add Category';
   String get deleteCategoryConfirm => languageCode == 'ar' ? 'هل أنت متأكد من حذف هذا التصنيف؟' : 'Are you sure you want to delete this category?';

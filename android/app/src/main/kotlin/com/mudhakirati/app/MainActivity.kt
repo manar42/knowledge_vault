@@ -1,4 +1,4 @@
-package com.example.knowledge_vault
+package com.mudhakirati.app
 
 import io.flutter.embedding.android.FlutterActivity
 

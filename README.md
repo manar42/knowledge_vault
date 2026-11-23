@@ -1,10 +1,12 @@
-# 🧠 Knowledge Vault (مخزن المعرفة)
+# 📓 مذكرتي (Mudhakirati)
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Hive](https://img.shields.io/badge/Hive-NoSQL-orange?style=for-the-badge)
 
-Knowledge Vault is a robust, offline-first personal knowledge management application built with **Flutter**. It allows users to store, organize, and retrieve their ideas, quotes, learning notes, and links securely on their local device.
+**مذكرتي (Mudhakirati)** هو تطبيق شخصي لإدارة المعرفة والملاحظات مبني بـ **Flutter**. يتيح للمستخدم حفظ أفكاره واقتباساته وملاحظاته وروابطه بشكل منظّم وآمن على جهازه دون الحاجة للإنترنت.
+
+> *Mudhakirati* is a robust, offline-first personal knowledge management app built with Flutter — designed for Arabic-speaking users who want to store, organize, and retrieve their ideas, quotes, notes, and links.
 
 ## ✨ Features
 
@@ -45,7 +47,7 @@ The image will appear here automatically on GitHub.
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/knowledge_vault.git
+   git clone https://github.com/your-username/mudhakirati.git
    ```
 2. **Install dependencies:**
    ```bash

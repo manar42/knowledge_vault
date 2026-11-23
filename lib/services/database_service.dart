@@ -40,34 +40,40 @@ class DatabaseService {
     }
   }
 
+  static const String defaultGeneralCategoryId = 'default_general';
+  static const String defaultWorshipCategoryId = 'default_worship';
+  static const String defaultWorkCategoryId = 'default_work';
+  static const String defaultLearningCategoryId = 'default_learning';
+  static const String defaultIdeasCategoryId = 'default_ideas';
+
   static Future<void> _seedDefaultCategories() async {
     final defaults = [
       Category(
-        id: _uuid.v4(),
+        id: defaultGeneralCategoryId,
         name: 'General', 
         iconCode: Icons.folder.codePoint, 
         colorValue: Colors.blue.value
       ),
       Category(
-        id: _uuid.v4(),
+        id: defaultWorshipCategoryId,
         name: 'Worship', // العبادة
         iconCode: Icons.mosque.codePoint, 
         colorValue: Colors.teal.value
       ),
       Category(
-        id: _uuid.v4(),
+        id: defaultWorkCategoryId,
         name: 'Work', // العمل
         iconCode: Icons.work.codePoint, 
         colorValue: Colors.orange.value
       ),
       Category(
-        id: _uuid.v4(),
+        id: defaultLearningCategoryId,
         name: 'Learning', // التعلم
         iconCode: Icons.school.codePoint, 
         colorValue: Colors.purple.value
       ),
       Category(
-        id: _uuid.v4(),
+        id: defaultIdeasCategoryId,
         name: 'Ideas', // أفكار
         iconCode: Icons.lightbulb.codePoint, 
         colorValue: Colors.amber.value
@@ -238,9 +244,8 @@ class DatabaseService {
     
     // 2. Update them to have null categoryId
     for (var k in affectedKnowledge) {
-      final updated = k.copyWith(categoryId: null);
+      final updated = k.copyWith(clearCategory: true);
       await knowledgeBox.put(updated.id, updated);
-      // Wait to ensure consistency, though put is async
     }
 
     // 3. Delete the category
@@ -251,8 +256,32 @@ class DatabaseService {
     return categoryBox.values.toList();
   }
 
-  static Category? getCategoryById(String id) {
-    return categoryBox.get(id);
+  /// الحصول على التصنيف بواسطة المعرف مع توفير خيار افتراضي ذكي (غير قابل لأن يكون null)
+  static Category getCategoryById(String? id) {
+    if (id != null && id.isNotEmpty) {
+      final cat = categoryBox.get(id);
+      if (cat != null) return cat;
+      // في حال كان المعرف يشير إلى 'general' أو لم يطابق مفتاح الصندوق ولكن يطابق كائناً فيه
+      try {
+        return categoryBox.values.firstWhere((c) => c.id == id || (id.contains('general') && c.name == 'General'));
+      } catch (_) {}
+    }
+
+    // إذا كان المعرف null أو لم يتم العثور عليه (مثلاً معارف قديمة)
+    // نعيد تصنيف General الافتراضي
+    try {
+      return categoryBox.values.firstWhere((c) => c.name == 'General');
+    } catch (_) {
+      if (categoryBox.values.isNotEmpty) {
+        return categoryBox.values.first;
+      }
+      return Category(
+        id: defaultGeneralCategoryId,
+        name: 'General',
+        iconCode: Icons.folder.codePoint,
+        colorValue: Colors.blue.value,
+      );
+    }
   }
 
 

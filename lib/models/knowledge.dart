@@ -64,6 +64,7 @@ class Knowledge extends Equatable {
     DateTime? updatedAt,
     String? imageUrl,
     String? categoryId,
+    bool clearCategory = false,
   }) {
     return Knowledge(
       id: id ?? this.id,
@@ -74,7 +75,7 @@ class Knowledge extends Equatable {
       createdAt: createdAt ?? this.createdAt,
       updatedAt: updatedAt ?? this.updatedAt,
       imageUrl: imageUrl ?? this.imageUrl,
-      categoryId: categoryId ?? this.categoryId,
+      categoryId: clearCategory ? null : (categoryId ?? this.categoryId),
     );
   }
 

@@ -23,7 +23,7 @@ class AppDrawer extends StatelessWidget {
                   gradient: LinearGradient(
                     colors: [
                       Theme.of(context).primaryColor,
-                      Theme.of(context).primaryColor.withOpacity(0.8),
+                      Theme.of(context).primaryColor.withAlpha(204),
                     ],
                     begin: isRTL ? Alignment.topRight : Alignment.topLeft,
                     end: isRTL ? Alignment.bottomLeft : Alignment.bottomRight,

@@ -237,7 +237,8 @@ class KnowledgeFormViewModel extends Cubit<KnowledgeFormState> {
 
       emit(currentState.copyWith(imageUrl: finalImagePath));
     } catch (e) {
-      print('Error picking image: $e');
+      // ignore: avoid_print
+      debugPrint('Error picking image: $e');
     }
   }
 

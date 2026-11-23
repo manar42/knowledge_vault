@@ -3,7 +3,10 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../viewmodels/home_viewmodel.dart';
 import '../../viewmodels/settings_viewmodel.dart';
 import '../../models/knowledge.dart';
+import '../../models/category.dart';
+import '../../services/database_service.dart';
 import '../../utils/app_localizations.dart';
+import '../../utils/helpers.dart';
 import '../widgets/app_drawer.dart';
 import '../widgets/knowledge_type_card.dart';
 import '../widgets/knowledge_card.dart';
@@ -138,27 +141,26 @@ class _HomeScreenState extends State<HomeScreen> {
                       // زر "الكل"
                        _buildCategoryChip(
                           context, 
-                          label: localizations.all ?? 'All', 
+                          label: localizations.all, 
+                          count: state.allKnowledge.length,
                           isSelected: state.selectedCategoryId == null,
                           onTap: () => context.read<HomeViewModel>().filterByCategory(null),
                         ),
                       const SizedBox(width: 8),
                       // باقي التصنيفات
                       ...state.categories.map((category) {
+                        final count = _getCategoryCount(category, state.allKnowledge);
                         return Padding(
                             padding: const EdgeInsetsDirectional.only(end: 8),
                             child: _buildCategoryChip(
                             context,
-                            label: _getLocalizedCategoryName(category.name, localizations),
+                            label: CategoryHelper.getLocalizedName(category.name, localizations),
                             icon: category.icon,
                             color: category.color,
+                            count: count,
                             isSelected: state.selectedCategoryId == category.id,
                             onTap: () {
-                                if (state.selectedCategoryId == category.id) {
-                                     context.read<HomeViewModel>().filterByCategory(null);
-                                } else {
-                                     context.read<HomeViewModel>().filterByCategory(category.id);
-                                }
+                              context.read<HomeViewModel>().filterByCategory(category.id);
                             },
                             onLongPress: category.name == 'General' ? null : () {
                                 _showDeleteCategoryDialog(context, category.id, localizations);
@@ -181,13 +183,13 @@ class _HomeScreenState extends State<HomeScreen> {
             child: Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
-                Text(
-                  state.selectedType != null
-                      ? '${state.filteredKnowledge.length} ${localizations.search}'
-                      : '${localizations.allTypes} (${state.filteredKnowledge.length})',
-                  style: Theme.of(context).textTheme.titleLarge,
+                Expanded(
+                  child: Text(
+                    _buildListTitle(state, localizations, languageCode),
+                    style: Theme.of(context).textTheme.titleLarge,
+                  ),
                 ),
-                if (state.selectedType != null || state.searchQuery.isNotEmpty)
+                if (state.selectedCategoryId != null || state.selectedType != null || state.searchQuery.isNotEmpty)
                   TextButton.icon(
                     onPressed: () {
                       context.read<HomeViewModel>().clearFilters();
@@ -349,6 +351,7 @@ class _HomeScreenState extends State<HomeScreen> {
       required String label,
       IconData? icon,
       Color? color,
+      int? count,
       required bool isSelected,
       required VoidCallback onTap,
       VoidCallback? onLongPress,
@@ -362,12 +365,12 @@ class _HomeScreenState extends State<HomeScreen> {
       borderRadius: BorderRadius.circular(20),
       child: AnimatedContainer(
         duration: const Duration(milliseconds: 200),
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
         decoration: BoxDecoration(
-          color: isSelected ? effectiveColor : effectiveColor.withOpacity(0.1),
+          color: isSelected ? effectiveColor : effectiveColor.withAlpha(26),
           borderRadius: BorderRadius.circular(20),
           border: Border.all(
-            color: isSelected ? effectiveColor : effectiveColor.withOpacity(0.3),
+            color: isSelected ? effectiveColor : effectiveColor.withAlpha(77),
             width: 1,
           ),
         ),
@@ -380,7 +383,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 size: 18,
                 color: isSelected ? Colors.white : effectiveColor,
               ),
-              const SizedBox(width: 8),
+              const SizedBox(width: 6),
             ],
             Text(
               label,
@@ -389,6 +392,26 @@ class _HomeScreenState extends State<HomeScreen> {
                 fontWeight: FontWeight.bold,
               ),
             ),
+            if (count != null) ...[
+              const SizedBox(width: 6),
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                decoration: BoxDecoration(
+                  color: isSelected 
+                      ? Colors.white.withAlpha(51) 
+                      : effectiveColor.withAlpha(35),
+                  borderRadius: BorderRadius.circular(10),
+                ),
+                child: Text(
+                  '$count',
+                  style: TextStyle(
+                    color: isSelected ? Colors.white : effectiveColor,
+                    fontSize: 11,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+              ),
+            ],
           ],
         ),
       ),
@@ -527,15 +550,37 @@ class _HomeScreenState extends State<HomeScreen> {
     );
   }
 
-  String _getLocalizedCategoryName(String name, AppLocalizations localizations) {
-    switch (name) {
-      case 'General': return localizations.catGeneral;
-      case 'Worship': return localizations.catWorship;
-      case 'Work': return localizations.catWork;
-      case 'Learning': return localizations.catLearning;
-      case 'Ideas': return localizations.catIdeas;
-      default: return name;
+  int _getCategoryCount(Category category, List<Knowledge> allKnowledge) {
+    return allKnowledge.where((k) {
+      final itemCategory = DatabaseService.getCategoryById(k.categoryId);
+      return itemCategory.id == category.id;
+    }).length;
+  }
+
+  String _buildListTitle(HomeLoaded state, AppLocalizations localizations, String languageCode) {
+    if (state.selectedCategoryId != null) {
+      final selectedCat = state.categories.firstWhere(
+        (c) => c.id == state.selectedCategoryId,
+        orElse: () => DatabaseService.getCategoryById(state.selectedCategoryId),
+      );
+      final catName = CategoryHelper.getLocalizedName(selectedCat.name, localizations);
+      if (state.selectedType != null) {
+        final typeName = KnowledgeTypeHelper.getName(state.selectedType!, languageCode);
+        return '$catName • $typeName (${state.filteredKnowledge.length})';
+      }
+      return '$catName (${state.filteredKnowledge.length})';
+    } else if (state.selectedType != null) {
+      final typeName = KnowledgeTypeHelper.getName(state.selectedType!, languageCode);
+      return '$typeName (${state.filteredKnowledge.length})';
+    } else if (state.searchQuery.isNotEmpty) {
+      return '${localizations.search} (${state.filteredKnowledge.length})';
+    } else {
+      return '${localizations.allTypes} (${state.filteredKnowledge.length})';
     }
+  }
+
+  String _getLocalizedCategoryName(String name, AppLocalizations localizations) {
+    return CategoryHelper.getLocalizedName(name, localizations);
   }
 
   void _navigateToDetails(BuildContext context, String id) async {

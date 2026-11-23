@@ -95,7 +95,7 @@ class _SplashScreenState extends State<SplashScreen>
                           borderRadius: BorderRadius.circular(30),
                           boxShadow: [
                             BoxShadow(
-                              color: Colors.black.withOpacity(0.2),
+                              color: Colors.black.withAlpha(51),
                               blurRadius: 20,
                               spreadRadius: 5,
                             ),
@@ -116,7 +116,7 @@ class _SplashScreenState extends State<SplashScreen>
                               fontWeight: FontWeight.bold,
                               shadows: [
                                 Shadow(
-                                  color: Colors.black.withOpacity(0.3),
+                                  color: Colors.black.withAlpha(77),
                                   offset: const Offset(0, 2),
                                   blurRadius: 4,
                                 ),
@@ -127,7 +127,7 @@ class _SplashScreenState extends State<SplashScreen>
                       Text(
                         'Knowledge Vault',
                         style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                              color: Colors.white.withOpacity(0.9),
+                              color: Colors.white.withAlpha(230),
                               fontWeight: FontWeight.w400,
                             ),
                       ),
@@ -138,7 +138,7 @@ class _SplashScreenState extends State<SplashScreen>
                         height: 40,
                         child: CircularProgressIndicator(
                           valueColor: AlwaysStoppedAnimation<Color>(
-                            Colors.white.withOpacity(0.7),
+                            Colors.white.withAlpha(179),
                           ),
                           strokeWidth: 3,
                         ),

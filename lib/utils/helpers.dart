@@ -1,6 +1,28 @@
 import 'package:flutter/material.dart';
 import '../models/knowledge.dart';
 import 'app_colors.dart';
+import 'app_localizations.dart';
+
+/// Helper للحصول على معلومات وترجمة التصنيفات
+class CategoryHelper {
+  /// الحصول على الاسم المترجم للتصنيف
+  static String getLocalizedName(String name, AppLocalizations localizations) {
+    switch (name) {
+      case 'General':
+        return localizations.catGeneral;
+      case 'Worship':
+        return localizations.catWorship;
+      case 'Work':
+        return localizations.catWork;
+      case 'Learning':
+        return localizations.catLearning;
+      case 'Ideas':
+        return localizations.catIdeas;
+      default:
+        return name;
+    }
+  }
+}
 
 /// Helper للحصول على معلومات الأيقونات والألوان حسب النوع
 class KnowledgeTypeHelper {
@@ -81,7 +103,7 @@ class KnowledgeTypeHelper {
 
   /// الحصول على لون فاتح للخلفية
   static Color getLightColor(KnowledgeType type) {
-    return getColor(type).withOpacity(0.1);
+    return getColor(type).withAlpha(26);
   }
 }
 

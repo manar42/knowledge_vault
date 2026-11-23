@@ -27,47 +27,14 @@ class KnowledgeCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     // 1. Get Category Info
-    final category = knowledge.categoryId != null 
-        ? DatabaseService.getCategoryById(knowledge.categoryId!) 
-        : null;
-        
+    final category = DatabaseService.getCategoryById(knowledge.categoryId);
     final localizations = AppLocalizations.of(languageCode);
+    final categoryName = CategoryHelper.getLocalizedName(category.name, localizations);
 
-    // 2. Smart Hybrid Logic
-    String displayTitle;
-    Color displayColor;
-    IconData displayIcon;
-    
-    // الأيقونة دائماً تعبر عن النوع (وظيفية)
-    displayIcon = KnowledgeTypeHelper.getIcon(knowledge.type);
-    
-    // اللون يعبر عن التصنيف (بصري) - أو لون النوع كاحتياطي
-    if (category != null) {
-       displayColor = category.color;
-    } else {
-       displayColor = KnowledgeTypeHelper.getColor(knowledge.type);
-    }
-    
-    // العنوان يعتمد على السياق
+    // 2. Clear Visual Differentiation between Type and Category
+    final typeColor = KnowledgeTypeHelper.getColor(knowledge.type);
+    final typeIcon = KnowledgeTypeHelper.getIcon(knowledge.type);
     final typeName = KnowledgeTypeHelper.getName(knowledge.type, languageCode);
-    
-    if (category != null && category.name != 'General') {
-      // لو تصنيف مميز -> اعرض اسم التصنيف
-      String catName = category.name;
-       switch (category.name) {
-          case 'Worship': catName = localizations.catWorship; break;
-          case 'Work': catName = localizations.catWork; break;
-          case 'Learning': catName = localizations.catLearning; break;
-          case 'Ideas': catName = localizations.catIdeas; break;
-        }
-      displayTitle = catName;
-    } else {
-      // لو عام أو بدون تصنيف -> اعرض اسم النوع (رابط، ملاحظة..) أهم
-      displayTitle = typeName;
-    }
-    
-    // We can still use Type Color for the background tint if we want consistency?
-    // Or use Category Color. Let's use Category Color for consistency.
 
     return Card(
       margin: const EdgeInsets.only(bottom: 12),
@@ -82,31 +49,70 @@ class KnowledgeCard extends StatelessWidget {
               // Header
               Row(
                 children: [
-                  // Icon
+                  // Type Icon
                   Container(
                     padding: const EdgeInsets.all(8),
                     decoration: BoxDecoration(
-                      color: displayColor.withOpacity(0.1),
+                      color: typeColor.withAlpha(26),
                       borderRadius: BorderRadius.circular(8),
                     ),
                     child: Icon(
-                      displayIcon,
-                      color: displayColor,
+                      typeIcon,
+                      color: typeColor,
                       size: 20,
                     ),
                   ),
                   const SizedBox(width: 12),
-                  // Title
+                  // Title and Category Badge
                   Expanded(
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(
-                          displayTitle,
-                          style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                                color: displayColor,
-                                fontWeight: FontWeight.bold,
+                        Row(
+                          children: [
+                            Flexible(
+                              child: Text(
+                                typeName,
+                                style: Theme.of(context).textTheme.titleSmall?.copyWith(
+                                      color: typeColor,
+                                      fontWeight: FontWeight.bold,
+                                    ),
+                                overflow: TextOverflow.ellipsis,
                               ),
+                            ),
+                            const SizedBox(width: 8),
+                            // Category Badge
+                            Container(
+                              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                              decoration: BoxDecoration(
+                                color: category.color.withAlpha(26),
+                                borderRadius: BorderRadius.circular(12),
+                                border: Border.all(
+                                  color: category.color.withAlpha(77),
+                                  width: 1,
+                                ),
+                              ),
+                              child: Row(
+                                mainAxisSize: MainAxisSize.min,
+                                children: [
+                                  Icon(
+                                    category.icon,
+                                    size: 12,
+                                    color: category.color,
+                                  ),
+                                  const SizedBox(width: 4),
+                                  Text(
+                                    categoryName,
+                                    style: TextStyle(
+                                      color: category.color,
+                                      fontSize: 11,
+                                      fontWeight: FontWeight.w600,
+                                    ),
+                                  ),
+                                ],
+                              ),
+                            ),
+                          ],
                         ),
                         const SizedBox(height: 2),
                         Text(
@@ -121,7 +127,7 @@ class KnowledgeCard extends StatelessWidget {
                     IconButton(
                       icon: const Icon(Icons.open_in_new, size: 20),
                       onPressed: () => _launchURL(context, knowledge.content),
-                      color: displayColor,
+                      color: typeColor,
                       tooltip: 'Open Link',
                       padding: EdgeInsets.zero,
                       constraints: const BoxConstraints(minWidth: 40, minHeight: 40),
@@ -180,17 +186,17 @@ class KnowledgeCard extends StatelessWidget {
                         vertical: 4,
                       ),
                       decoration: BoxDecoration(
-                        color: displayColor.withOpacity(0.1),
+                        color: typeColor.withAlpha(26),
                         borderRadius: BorderRadius.circular(6),
                         border: Border.all(
-                          color: displayColor.withOpacity(0.3),
+                          color: typeColor.withAlpha(77),
                           width: 1,
                         ),
                       ),
                       child: Text(
                         '#$tag',
                         style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                              color: displayColor,
+                              color: typeColor,
                               fontWeight: FontWeight.w600,
                             ),
                       ),

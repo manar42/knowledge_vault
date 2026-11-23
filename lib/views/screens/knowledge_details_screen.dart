@@ -12,7 +12,8 @@ import '../../viewmodels/knowledge_details_viewmodel.dart';
 import '../../viewmodels/settings_viewmodel.dart';
 import '../../utils/app_localizations.dart';
 import '../../utils/helpers.dart';
-import 'package:knowledge_vault/models/knowledge.dart';
+import '../../services/database_service.dart';
+import 'package:mudhakirati/models/knowledge.dart';
 import 'knowledge_form_screen.dart';
 
 /// شاشة تفاصيل المعرفة
@@ -70,6 +71,8 @@ class _KnowledgeDetailsScreenState extends State<KnowledgeDetailsScreen> {
 
               if (state is KnowledgeDetailsLoaded) {
                 final knowledge = state.knowledge;
+                final category = DatabaseService.getCategoryById(knowledge.categoryId);
+                final categoryName = CategoryHelper.getLocalizedName(category.name, localizations);
                 final color = KnowledgeTypeHelper.getColor(knowledge.type);
                 final gradient = KnowledgeTypeHelper.getGradient(knowledge.type);
                 final icon = KnowledgeTypeHelper.getIcon(knowledge.type);
@@ -97,15 +100,43 @@ class _KnowledgeDetailsScreenState extends State<KnowledgeDetailsScreen> {
                                   children: [
                                     Icon(icon, size: 48, color: Colors.white),
                                     const SizedBox(height: 12),
-                                    Text(
-                                      typeName,
-                                      style: Theme.of(context)
-                                          .textTheme
-                                          .displaySmall
-                                          ?.copyWith(
-                                            color: Colors.white,
-                                            fontWeight: FontWeight.bold,
+                                    Row(
+                                      children: [
+                                        Text(
+                                          typeName,
+                                          style: Theme.of(context)
+                                              .textTheme
+                                              .displaySmall
+                                              ?.copyWith(
+                                                color: Colors.white,
+                                                fontWeight: FontWeight.bold,
+                                              ),
+                                        ),
+                                        const SizedBox(width: 12),
+                                        Container(
+                                          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                                          decoration: BoxDecoration(
+                                            color: Colors.white.withAlpha(51),
+                                            borderRadius: BorderRadius.circular(16),
+                                            border: Border.all(color: Colors.white.withAlpha(100)),
                                           ),
+                                          child: Row(
+                                            mainAxisSize: MainAxisSize.min,
+                                            children: [
+                                              Icon(category.icon, size: 14, color: Colors.white),
+                                              const SizedBox(width: 6),
+                                              Text(
+                                                categoryName,
+                                                style: const TextStyle(
+                                                  color: Colors.white,
+                                                  fontSize: 13,
+                                                  fontWeight: FontWeight.bold,
+                                                ),
+                                              ),
+                                            ],
+                                          ),
+                                        ),
+                                      ],
                                     ),
                                   ],
                                 ),
@@ -266,11 +297,11 @@ class _KnowledgeDetailsScreenState extends State<KnowledgeDetailsScreen> {
                                               vertical: 8,
                                             ),
                                             decoration: BoxDecoration(
-                                              color: color.withOpacity(0.1),
+                                              color: color.withAlpha(26),
                                               borderRadius:
                                                   BorderRadius.circular(8),
                                               border: Border.all(
-                                                color: color.withOpacity(0.3),
+                                                color: color.withAlpha(77),
                                                 width: 1,
                                               ),
                                             ),
@@ -321,7 +352,7 @@ class _KnowledgeDetailsScreenState extends State<KnowledgeDetailsScreen> {
                                               const EdgeInsets.only(bottom: 8),
                                           padding: const EdgeInsets.all(12),
                                           decoration: BoxDecoration(
-                                            color: relatedColor.withOpacity(0.1),
+                                            color: relatedColor.withAlpha(26),
                                             borderRadius:
                                                 BorderRadius.circular(8),
                                           ),
@@ -350,12 +381,20 @@ class _KnowledgeDetailsScreenState extends State<KnowledgeDetailsScreen> {
                               const SizedBox(height: 16),
                             ],
 
-                            // معلومات التاريخ
+                            // معلومات التصنيف والتاريخ
                             Card(
                               child: Padding(
                                 padding: const EdgeInsets.all(20),
                                 child: Column(
                                   children: [
+                                    _buildInfoRow(
+                                      context,
+                                      category.icon,
+                                      localizations.category,
+                                      categoryName,
+                                      iconColor: category.color,
+                                    ),
+                                    const Divider(height: 24),
                                     _buildInfoRow(
                                       context,
                                       Icons.calendar_today,
@@ -392,10 +431,11 @@ class _KnowledgeDetailsScreenState extends State<KnowledgeDetailsScreen> {
   }
 
   Widget _buildInfoRow(
-      BuildContext context, IconData icon, String label, String value) {
+      BuildContext context, IconData icon, String label, String value,
+      {Color? iconColor}) {
     return Row(
       children: [
-        Icon(icon, size: 20),
+        Icon(icon, size: 20, color: iconColor),
         const SizedBox(width: 12),
         Expanded(
           child: Column(

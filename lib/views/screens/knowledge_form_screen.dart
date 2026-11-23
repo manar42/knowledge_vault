@@ -232,15 +232,8 @@ class _KnowledgeFormScreenState extends State<KnowledgeFormScreen> {
         final isSelected = state.selectedCategoryId == category.id;
         final color = category.color;
 
-        // الترجمة اليدوية للتصنيفات الافتراضية
-        String displayName = category.name;
-        switch (category.name) {
-          case 'General': displayName = localizations.catGeneral; break;
-          case 'Worship': displayName = localizations.catWorship; break;
-          case 'Work': displayName = localizations.catWork; break;
-          case 'Learning': displayName = localizations.catLearning; break;
-          case 'Ideas': displayName = localizations.catIdeas; break;
-        }
+        // الترجمة للتصنيفات
+        final displayName = CategoryHelper.getLocalizedName(category.name, localizations);
 
         return InkWell(
           onTap: () {
@@ -251,10 +244,10 @@ class _KnowledgeFormScreenState extends State<KnowledgeFormScreen> {
             duration: const Duration(milliseconds: 200),
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
             decoration: BoxDecoration(
-              color: isSelected ? color : color.withOpacity(0.1),
+              color: isSelected ? color : color.withAlpha(26),
               borderRadius: BorderRadius.circular(12),
               border: Border.all(
-                color: isSelected ? color : color.withOpacity(0.3),
+                color: isSelected ? color : color.withAlpha(77),
                 width: isSelected ? 2 : 1,
               ),
             ),
@@ -306,10 +299,10 @@ class _KnowledgeFormScreenState extends State<KnowledgeFormScreen> {
             duration: const Duration(milliseconds: 200),
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
             decoration: BoxDecoration(
-              color: isSelected ? color : color.withOpacity(0.1),
+              color: isSelected ? color : color.withAlpha(26),
               borderRadius: BorderRadius.circular(12),
               border: Border.all(
-                color: isSelected ? color : color.withOpacity(0.3),
+                color: isSelected ? color : color.withAlpha(77),
                 width: isSelected ? 2 : 1,
               ),
             ),
@@ -477,7 +470,7 @@ class _KnowledgeFormScreenState extends State<KnowledgeFormScreen> {
       constraints: const BoxConstraints(maxHeight: 200),
       decoration: BoxDecoration(
         border: Border.all(
-          color: Theme.of(context).colorScheme.outline.withOpacity(0.3),
+          color: Theme.of(context).colorScheme.outline.withAlpha(77),
         ),
         borderRadius: BorderRadius.circular(12),
       ),

@@ -150,7 +150,13 @@ class HomeViewModel extends Cubit<HomeState> {
           knowledge.tags.any((tag) => tag.toLowerCase().contains(query.toLowerCase()));
 
       // 2. Category
-      bool matchesCategory = categoryId == null || knowledge.categoryId == categoryId;
+      bool matchesCategory;
+      if (categoryId == null) {
+        matchesCategory = true;
+      } else {
+        final itemCategory = DatabaseService.getCategoryById(knowledge.categoryId);
+        matchesCategory = itemCategory.id == categoryId;
+      }
 
       // 3. Type
       bool matchesType = type == null || knowledge.type == type;
