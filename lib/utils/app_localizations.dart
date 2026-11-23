@@ -35,6 +35,11 @@ class AppLocalizations {
   String get deleteCategoryConfirm => languageCode == 'ar' ? 'هل أنت متأكد من حذف هذا التصنيف؟' : 'Are you sure you want to delete this category?';
   String get deleteCategoryNote => languageCode == 'ar' ? 'المعارف المرتبطة بهذا التصنيف ستبقى ولكن ستصبح غير مصنفة.' : 'Knowledge entries in this category will remain but become uncategorized.';
   String get name => languageCode == 'ar' ? 'الاسم' : 'Name';
+  String get categoryNameHint => languageCode == 'ar' ? 'اسم التصنيف (مثال: قراءة، رياضة...)' : 'Category name (e.g. Reading, Sports...)';
+  String get chooseColor => languageCode == 'ar' ? 'اختر لوناً' : 'Choose Color';
+  String get chooseIcon => languageCode == 'ar' ? 'اختر أيقونة' : 'Choose Icon';
+  String get preview => languageCode == 'ar' ? 'معاينة' : 'Preview';
+  String get customColor => languageCode == 'ar' ? 'تخصيص اللون' : 'Custom Color';
 
   // Default Categories
   String get catGeneral => languageCode == 'ar' ? 'عام' : 'General';

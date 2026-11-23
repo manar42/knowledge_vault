@@ -10,6 +10,7 @@ import '../../viewmodels/settings_viewmodel.dart';
 import '../../models/knowledge.dart';
 import '../../utils/app_localizations.dart';
 import '../../utils/helpers.dart';
+import '../widgets/add_category_dialog.dart';
 
 /// شاشة إضافة/تعديل المعرفة
 class KnowledgeFormScreen extends StatefulWidget {
@@ -228,50 +229,95 @@ class _KnowledgeFormScreenState extends State<KnowledgeFormScreen> {
     return Wrap(
       spacing: 12,
       runSpacing: 12,
-      children: state.allCategories.map((category) {
-        final isSelected = state.selectedCategoryId == category.id;
-        final color = category.color;
+      children: [
+        ...state.allCategories.map((category) {
+          final isSelected = state.selectedCategoryId == category.id;
+          final color = category.color;
 
-        // الترجمة للتصنيفات
-        final displayName = CategoryHelper.getLocalizedName(category.name, localizations);
+          // الترجمة للتصنيفات
+          final displayName = CategoryHelper.getLocalizedName(category.name, localizations);
 
-        return InkWell(
+          return InkWell(
+            onTap: () {
+              context.read<KnowledgeFormViewModel>().selectCategory(category.id);
+            },
+            borderRadius: BorderRadius.circular(12),
+            child: AnimatedContainer(
+              duration: const Duration(milliseconds: 200),
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+              decoration: BoxDecoration(
+                color: isSelected ? color : color.withAlpha(26),
+                borderRadius: BorderRadius.circular(12),
+                border: Border.all(
+                  color: isSelected ? color : color.withAlpha(77),
+                  width: isSelected ? 2 : 1,
+                ),
+              ),
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Icon(
+                    category.icon,
+                    color: isSelected ? Colors.white : color,
+                    size: 20,
+                  ),
+                  const SizedBox(width: 8),
+                  Text(
+                    displayName,
+                    style: TextStyle(
+                      color: isSelected ? Colors.white : color,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          );
+        }),
+        // زر إضافة تصنيف جديد مباشرة من شاشة كتابة المعرفة
+        InkWell(
           onTap: () {
-            context.read<KnowledgeFormViewModel>().selectCategory(category.id);
+            showDialog(
+              context: context,
+              builder: (dialogCtx) => AddCategoryDialog(
+                localizations: localizations,
+                onAdd: (name, icon, color) {
+                  context.read<KnowledgeFormViewModel>().addAndSelectCategory(name, icon, color);
+                },
+              ),
+            );
           },
           borderRadius: BorderRadius.circular(12),
-          child: AnimatedContainer(
-            duration: const Duration(milliseconds: 200),
-            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+          child: Container(
+            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
             decoration: BoxDecoration(
-              color: isSelected ? color : color.withAlpha(26),
               borderRadius: BorderRadius.circular(12),
               border: Border.all(
-                color: isSelected ? color : color.withAlpha(77),
-                width: isSelected ? 2 : 1,
+                color: Theme.of(context).dividerColor,
+                style: BorderStyle.solid,
               ),
             ),
             child: Row(
               mainAxisSize: MainAxisSize.min,
               children: [
                 Icon(
-                  category.icon,
-                  color: isSelected ? Colors.white : color,
+                  Icons.add_circle_outline_rounded,
                   size: 20,
+                  color: Theme.of(context).colorScheme.primary,
                 ),
-                const SizedBox(width: 8),
+                const SizedBox(width: 6),
                 Text(
-                  displayName,
+                  localizations.addCategory,
                   style: TextStyle(
-                    color: isSelected ? Colors.white : color,
-                    fontWeight: FontWeight.bold,
+                    color: Theme.of(context).colorScheme.primary,
+                    fontWeight: FontWeight.w600,
                   ),
                 ),
               ],
             ),
           ),
-        );
-      }).toList(),
+        ),
+      ],
     );
   }
 

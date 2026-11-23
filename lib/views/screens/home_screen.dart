@@ -10,6 +10,7 @@ import '../../utils/helpers.dart';
 import '../widgets/app_drawer.dart';
 import '../widgets/knowledge_type_card.dart';
 import '../widgets/knowledge_card.dart';
+import '../widgets/add_category_dialog.dart';
 import 'knowledge_form_screen.dart';
 import 'knowledge_details_screen.dart';
 
@@ -419,97 +420,15 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   void _showAddCategoryDialog(BuildContext context, AppLocalizations localizations) {
-    final nameController = TextEditingController();
-    // Default values
-    IconData selectedIcon = Icons.folder;
-    Color selectedColor = Colors.blue;
-
     showDialog(
       context: context,
-      builder: (context) {
-        return StatefulBuilder(
-          builder: (context, setState) {
-            return AlertDialog(
-              title: Text(localizations.addCategory ?? 'Add Category'),
-              content: Column(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  TextField(
-                    controller: nameController,
-                    decoration: InputDecoration(
-                      labelText: localizations.name ?? 'Name',
-                      border: const OutlineInputBorder(),
-                    ),
-                  ),
-                  const SizedBox(height: 16),
-                  Row(
-                    mainAxisAlignment: MainAxisAlignment.spaceAround,
-                    children: [
-                      _buildIconSelector(context, selectedIcon, (icon) {
-                        setState(() => selectedIcon = icon);
-                      }),
-                      _buildColorSelector(context, selectedColor, (color) {
-                        setState(() => selectedColor = color);
-                      }),
-                    ],
-                  ),
-                ],
-              ),
-              actions: [
-                TextButton(
-                  onPressed: () => Navigator.pop(context),
-                  child: Text(localizations.cancel),
-                ),
-                ElevatedButton(
-                  onPressed: () {
-                    if (nameController.text.isNotEmpty) {
-                      // Access ViewModel via context provided to showDialog? 
-                      // No, need parent context.
-                      // Actually, read from parent context since showDialog inherits? 
-                      // Safer to pass viewModel or read using correct context.
-                      Navigator.pop(context);
-                      // Use the outer context
-                      this.context.read<HomeViewModel>().addCategory(
-                        nameController.text.trim(),
-                        selectedIcon,
-                        selectedColor,
-                      );
-                    }
-                  },
-                  child: Text(localizations.add),
-                ),
-              ],
-            );
+      builder: (dialogContext) {
+        return AddCategoryDialog(
+          localizations: localizations,
+          onAdd: (name, icon, color) {
+            context.read<HomeViewModel>().addCategory(name, icon, color);
           },
         );
-      },
-    );
-  }
-
-  Widget _buildIconSelector(BuildContext context, IconData current, Function(IconData) onSelect) {
-    final icons = [Icons.work, Icons.school, Icons.home, Icons.star, Icons.person, Icons.book, Icons.monitor_heart, Icons.lightbulb, Icons.shopping_cart, Icons.flight];
-    return DropdownButton<IconData>(
-      value: icons.contains(current) ? current : icons.first,
-      items: icons.map((icon) => DropdownMenuItem(
-        value: icon,
-        child: Icon(icon),
-      )).toList(),
-      onChanged: (val) {
-        if (val != null) onSelect(val);
-      },
-    );
-  }
-
-  Widget _buildColorSelector(BuildContext context, Color current, Function(Color) onSelect) {
-    final colors = [Colors.blue, Colors.red, Colors.green, Colors.orange, Colors.purple, Colors.teal, Colors.pink, Colors.brown];
-     return DropdownButton<int>(
-      value: colors.map((c) => c.value).contains(current.value) ? current.value : colors.first.value,
-      items: colors.map((color) => DropdownMenuItem(
-        value: color.value,
-        child: Container(width: 24, height: 24, color: color),
-      )).toList(),
-      onChanged: (val) {
-        if (val != null) onSelect(Color(val));
       },
     );
   }

@@ -1,3 +1,4 @@
+import 'package:flutter/material.dart' hide Category;
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:equatable/equatable.dart';
 import 'package:flutter/foundation.dart' hide Category; // for kIsWeb
@@ -155,6 +156,27 @@ class KnowledgeFormViewModel extends Cubit<KnowledgeFormState> {
       allTags: allTags,
       imageUrl: knowledge.imageUrl,
     ));
+  }
+
+  /// إضافة تصنيف جديد وتحديده مباشرة
+  Future<void> addAndSelectCategory(String name, IconData icon, Color color) async {
+    final currentState = state;
+    if (currentState is! KnowledgeFormEditing) return;
+
+    try {
+      final newCategory = await DatabaseService.addCategory(
+        name: name,
+        iconCode: icon.codePoint,
+        colorValue: color.value,
+      );
+      final updatedCategories = DatabaseService.getAllCategories();
+      emit(currentState.copyWith(
+        allCategories: updatedCategories,
+        selectedCategoryId: newCategory.id,
+      ));
+    } catch (e) {
+      debugPrint('Error adding category from form: $e');
+    }
   }
 
   /// تحديد نوع المعرفة
