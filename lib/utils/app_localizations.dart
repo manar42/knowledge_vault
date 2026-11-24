@@ -49,9 +49,9 @@ class AppLocalizations {
   String get catIdeas => languageCode == 'ar' ? 'أفكار' : 'Ideas';
 
   // Home Screen
-  String get appName => languageCode == 'ar' ? 'مخزن المعرفة' : 'Knowledge Vault';
+  String get appName => languageCode == 'ar' ? 'مذكرتي' : 'Mudhakirati';
   String get welcomeMessage =>
-      languageCode == 'ar' ? 'مرحباً بك في مخزن المعرفة' : 'Welcome to Knowledge Vault';
+      languageCode == 'ar' ? 'مرحباً بك في مذكرتي' : 'Welcome to Mudhakirati';
   String get searchHint =>
       languageCode == 'ar' ? 'ابحث في معارفك...' : 'Search your knowledge...';
   String get filterByType =>
