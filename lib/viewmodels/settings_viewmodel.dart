@@ -78,7 +78,7 @@ class SettingsViewModel extends Cubit<SettingsState> {
 
         await Share.shareXFiles(
           [XFile(file.path)],
-          text: 'Mudhakirati Backup',
+          text: 'Mozakerati Backup',
         );
       }
     } catch (e) {
