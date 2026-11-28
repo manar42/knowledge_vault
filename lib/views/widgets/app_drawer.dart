@@ -37,7 +37,7 @@ class AppDrawer extends StatelessWidget {
                   ),
                 ),
                 accountEmail: Text(
-                  isRTL ? 'مخزن معرفتك الشخصي' : 'Your personal knowledge vault',
+                  isRTL ? 'مذكرتك ومعرفتك الشخصية' : 'Your personal notes & knowledge',
                   style: const TextStyle(color: Colors.white70),
                 ),
                 currentAccountPicture: const CircleAvatar(

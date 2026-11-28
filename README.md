@@ -1,12 +1,12 @@
-# 📓 مذكرتي (Mudhakirati)
+# 📓 مذكرتي (Mozakerati)
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Hive](https://img.shields.io/badge/Hive-NoSQL-orange?style=for-the-badge)
 
-**مذكرتي (Mudhakirati)** هو تطبيق شخصي لإدارة المعرفة والملاحظات مبني بـ **Flutter**. يتيح للمستخدم حفظ أفكاره واقتباساته وملاحظاته وروابطه بشكل منظّم وآمن على جهازه دون الحاجة للإنترنت.
+**مذكرتي (Mozakerati)** هو تطبيق شخصي لإدارة المعرفة والملاحظات مبني بـ **Flutter**. يتيح للمستخدم حفظ أفكاره واقتباساته وملاحظاته وروابطه بشكل منظّم وآمن على جهازه دون الحاجة للإنترنت.
 
-> *Mudhakirati* is a robust, offline-first personal knowledge management app built with Flutter — designed for Arabic-speaking users who want to store, organize, and retrieve their ideas, quotes, notes, and links.
+> *Mozakerati* is a robust, offline-first personal knowledge management app built with Flutter — designed for Arabic-speaking users who want to store, organize, and retrieve their ideas, quotes, notes, and links.
 
 ## ✨ Features
 

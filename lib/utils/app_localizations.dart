@@ -49,9 +49,9 @@ class AppLocalizations {
   String get catIdeas => languageCode == 'ar' ? 'أفكار' : 'Ideas';
 
   // Home Screen
-  String get appName => languageCode == 'ar' ? 'مذكرتي' : 'Mudhakirati';
+  String get appName => languageCode == 'ar' ? 'مذكرتي' : 'Mozakerati';
   String get welcomeMessage =>
-      languageCode == 'ar' ? 'مرحباً بك في مذكرتي' : 'Welcome to Mudhakirati';
+      languageCode == 'ar' ? 'مرحباً بك في مذكرتي' : 'Welcome to Mozakerati';
   String get searchHint =>
       languageCode == 'ar' ? 'ابحث في معارفك...' : 'Search your knowledge...';
   String get filterByType =>

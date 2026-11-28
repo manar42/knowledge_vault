@@ -107,10 +107,10 @@ class _SplashScreenState extends State<SplashScreen>
                           color: AppColors.primary,
                         ),
                       ),
-                      const SizedBox(height: 24),
+                      const SizedBox(height: 36),
                       // اسم التطبيق
                       Text(
-                        'مخزن المعرفة',
+                        'مذكرتي',
                         style: Theme.of(context).textTheme.displayMedium?.copyWith(
                               color: Colors.white,
                               fontWeight: FontWeight.bold,
@@ -123,9 +123,9 @@ class _SplashScreenState extends State<SplashScreen>
                               ],
                             ),
                       ),
-                      const SizedBox(height: 8),
+                      const SizedBox(height: 12),
                       Text(
-                        'Knowledge Vault',
+                        'Mozakerati',
                         style: Theme.of(context).textTheme.titleLarge?.copyWith(
                               color: Colors.white.withAlpha(230),
                               fontWeight: FontWeight.w400,
